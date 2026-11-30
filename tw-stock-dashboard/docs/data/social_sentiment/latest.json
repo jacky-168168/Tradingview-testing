@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-29T17:42:28.582679Z",
+  "generatedAt": "2026-11-30T02:39:58.245195Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 14,
+      "freshCount": 16,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 12,
-      "pushLabelsFound": 19
+      "boardFreshCount": 3,
+      "pushLabelsFound": 5
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 12,
+      "freshCount": 19,
       "queryHealth": {
         "queriesAttempted": 10,
         "queriesSucceeded": 10,
@@ -43,34 +43,34 @@
     },
     "新聞": {
       "status": "ok",
-      "freshCount": 65
+      "freshCount": 55
     }
   },
   "social": {
-    "sample": 9,
+    "sample": 14,
     "bull": 0,
     "bear": 0,
-    "neutral": 9,
+    "neutral": 14,
     "directional": 0,
     "status": "已有樣本｜尚無明確多空方向",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
-    "rawSample": 35,
-    "investmentDiscussion": 9,
-    "originalDiscussion": 9,
+    "rawSample": 41,
+    "investmentDiscussion": 14,
+    "originalDiscussion": 14,
     "repostedNews": 23,
-    "unrelated": 3,
+    "unrelated": 4,
     "platformCounts": {
-      "PTT": 0,
-      "Bluesky": 9,
+      "PTT": 1,
+      "Bluesky": 13,
       "Threads": 0,
       "Instagram": 0
     }
   },
   "news": {
-    "sample": 65,
+    "sample": 55,
     "bull": 1,
     "bear": 0,
-    "neutral": 64,
+    "neutral": 54,
     "directional": 1,
     "status": "已有樣本｜偏多討論較多",
     "method": "只要有一篇有效公開貼文就視為已有樣本；關鍵詞僅供觀察，篇數少不代表市場共識，也不是留言全文分析"
@@ -81,6 +81,181 @@
     "method": "僅 G 前20名、文章標題完全對上股票代號或公司名稱；無命中不列榜。至少3篇非新聞轉載且價量延伸才顯示過熱觀察，不代表買賣訊號"
   },
   "items": [
+    {
+      "platform": "Bluesky",
+      "title": "#中央社即時新聞 財經新聞 09:14 台股早盤勁揚逾1300點重返4萬點 台積電漲50元 （中央社記者鍾榮峰台北30日電）九合一選後台股今天開盤，美股期貨及日韓股市勁揚帶動，加權指數開高走強，一舉收復年線約39703點和4萬點大關，早盤最高40640點，大漲逾1300點，權值股龍頭台積電早盤揚升，最高2230元，",
+      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n3iok5j6ww62",
+      "publishedAt": "2026-11-30T02:25:31Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "#中央社即時新聞 財經新聞 09:02 台股開盤漲595.99點 （中央社台北30日電）台北股市今天開盤漲595.99點，加權股價指數為39904.07點，成交金額新台幣121.12億元。1151130 www.cna.com.tw/news/afe/202… #新聞",
+      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n3iojkwdbtd2",
+      "publishedAt": "2026-11-30T02:25:08Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[請益] 不忙著後空翻，日本機器人股價卻先飛了？",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796003671.A.34A.html",
+      "publishedAt": "2026-11-30T01:54:31Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 28,
+      "pushLabel": "28",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "理性分析",
+        "confidence": "中",
+        "evidence": "日本機器人股價卻先飛了？",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796002097.A.FB1.html",
+      "publishedAt": "2026-11-30T01:28:17Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 43,
+      "pushLabel": "43",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 九合一大選後，台股今天開盤及本週走勢備受關注，美股期貨早盤勁揚。法人分析，市場恐慌因素降低，台股籌碼漸沉澱，九合一選後行情回歸基本面，台股走勢震盪反彈格局，加權指數今天收月線挑戰重返4萬點，12月波動率可漸收斂。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3ijgdu3yc2i",
+      "publishedAt": "2026-11-30T00:54:03.514519Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "九合一大選後，台股今天開盤及本週走勢備受關注",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "#中央社即時新聞 財經新聞 08:15 美股期貨勁揚 法人：台股選後拚重返4萬點12月波動收斂 （中央社記者鍾榮峰台北30日電）九合一大選後，台股今天開盤及本週走勢備受關注，美股期貨早盤勁揚。法人分析，市場恐慌因素降低，台股籌碼漸沉澱，九合一選後行情回歸基本面，台股走勢震盪反彈格局，加權指數今天收月線挑戰重返4萬點",
+      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n3ij7wwtwzd2",
+      "publishedAt": "2026-11-30T00:50:19Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[閒聊] 2026/11/30 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795998628.A.E16.html",
+      "publishedAt": "2026-11-30T00:30:28Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 100,
+      "pushLabel": "爆",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 標普500明年底上看1萬點？華爾街策略師看",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795996800.A.019.html",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📺 數字台灣 📢 精彩片段》黃仁勳牽動台股漲跌！台灣AI產業命運與共",
+      "url": "https://bsky.app/profile/videolist2.nzcow.com/post/3n3iereisft2n",
+      "publishedAt": "2026-11-29T23:30:44.584032Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "黃仁勳牽動台股漲跌！台灣AI產業命運與共",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "九合一大選結束了 三黨都有自己滿意的部分 這樣三贏的選舉 能夠讓台股選後大漲嗎？ www.youtube.com/live/QoyjUIh... 讓我們一起迎向獲利的朝陽吧 #蛸音Live #投機實作 #台灣Vtuber",
+      "url": "https://bsky.app/profile/aoiheart.bsky.social/post/3n3hvpsuuck2d",
+      "publishedAt": "2026-11-29T19:01:26.473000Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "非投資內容",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "九合一大選結束了 三黨都有自己滿意的部分 這樣三贏的選舉 能夠讓台股選後大漲嗎？",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "11/30~12/6週表 11/30(週一) 九合一選舉過後，台股第一個交易日是漲還是跌？ 今天跟你一起發財 12/2(週三) 我的朋友們真的要出道啦！ 請讓我用一場直播介紹她們 12/4(週五) 異病偵探大結局！ 主角一直隱藏的真相到底是什麼？ 12/5(週六) 久違的棉花糖 把你的問題都丟進來吧~ #週表",
+      "url": "https://bsky.app/profile/aoiheart.bsky.social/post/3n3htzeqkyk2d",
+      "publishedAt": "2026-11-29T18:30:59.710000Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "非投資內容",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "11/30(週一) 九合一選舉過後，台股第一個交易日是漲還是跌？",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
     {
       "platform": "Bluesky",
       "title": "之前把電子寵物(又在mean)氣跑ㄌ 今天突然想到不知道投票完如何 結果去看脆 哇靠還是個堅定草女 還在講司法迫害查無不法阿北被關一年該死民進黨😡😡😡🫵🏻🫵🏻🫵🏻（檢舉的不是國民黨嗎？？？ 我真的是大救命 好想留言叫他去買台積電股票 你那邊還來得及😭⁉️😭⁉️（不要再招惹野生動物ㄌ😍",
@@ -110,10 +285,7 @@
       "contentType": "非投資話題",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 38,
-      "pushLabel": "38",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -124,10 +296,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 43,
-      "pushLabel": "43",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -138,10 +307,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 63,
-      "pushLabel": "63",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -152,10 +318,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 65,
-      "pushLabel": "65",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -186,10 +349,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 100,
-      "pushLabel": "爆",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -200,10 +360,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 74,
-      "pushLabel": "74",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -225,10 +382,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 97,
-      "pushLabel": "97",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -239,10 +393,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 58,
-      "pushLabel": "58",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -273,10 +424,7 @@
       "contentType": "非投資話題",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 12,
-      "pushLabel": "12",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -287,10 +435,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 69,
-      "pushLabel": "69",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -312,10 +457,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 36,
-      "pushLabel": "36",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -366,10 +508,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 5,
-      "pushLabel": "5",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -527,70 +666,15 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 寧德時代深港股齊跌 A股市值跌破萬億關口",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795833016.A.792.html",
-      "publishedAt": "2026-11-28T02:30:16Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 華碩推頂級行動工作站筆電 配備輝達超級",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795829086.A.7FA.html",
-      "publishedAt": "2026-11-28T01:24:46Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] DRAM價格漲勢恐提前反轉！TrendForce示",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795822960.A.F78.html",
-      "publishedAt": "2026-11-27T23:42:40Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 輝達高階Blackwell晶片流入大陸 出現在與",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795812862.A.CB5.html",
-      "publishedAt": "2026-11-27T20:54:22Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 主動ETF/外資共同買賣超排行 (11/27)",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795807836.A.8DA.html",
-      "publishedAt": "2026-11-27T19:30:36Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "【#雙熊漫談】賠錢股該抱還是換？｜看懂大盤跌兩成背後的獲利真相 #台股修正 #賠錢股解套 #投資策略 #國安基金 #理財思維",
-      "url": "https://www.youtube.com/watch?v=OG39kgUOmTE",
-      "publishedAt": "2026-11-29T16:00:17Z",
-      "sourceName": "雙熊漫談",
+      "title": "台積電 vs 台達電｜32 年股價交會 25 秒看完 #Shorts #台股 #台積電 #台達電 #股票",
+      "url": "https://www.youtube.com/watch?v=tpVjRUU3lJA",
+      "publishedAt": "2026-11-30T02:38:57Z",
+      "sourceName": "Carson Quant",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -930,107 +1014,9 @@
   "pttNewsItems": [
     {
       "platform": "PTT",
-      "title": "[新聞] 美國驚爆2年來最大銀行倒閉案！　近2000",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795944328.A.FAD.html",
-      "publishedAt": "2026-11-29T09:25:28Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 100,
-      "pushLabel": "爆",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 疑炒股失利背債 高雄30歲男關房內...陳屍",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795939455.A.E87.html",
-      "publishedAt": "2026-11-29T08:04:15Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 97,
-      "pushLabel": "97",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 「AI股神」高喊抄底！稱Anthropic被嚴重",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795943441.A.DAE.html",
-      "publishedAt": "2026-11-29T09:10:41Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 74,
-      "pushLabel": "74",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 選後台股行情來了？專家點名「2大補漲族",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795922772.A.25D.html",
-      "publishedAt": "2026-11-29T03:26:12Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 69,
-      "pushLabel": "69",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] AI或已在密碼學取得重大突破！專家示警銀",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795953937.A.CA1.html",
-      "publishedAt": "2026-11-29T12:05:37Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 65,
-      "pushLabel": "65",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 外媒追查GB300流入中國 技嘉正式回應了",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795960875.A.54F.html",
-      "publishedAt": "2026-11-29T14:01:15Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 63,
-      "pushLabel": "63",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] Google擬向SpaceX租更多算力 馬斯克：GP",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795932449.A.CFD.html",
-      "publishedAt": "2026-11-29T06:07:29Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 58,
-      "pushLabel": "58",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 美防堵奏效？傳Kimi更新延宕 轉蒸餾谷歌M",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795962098.A.E05.html",
-      "publishedAt": "2026-11-29T14:21:38Z",
+      "title": "[新聞] 台積電Q3分紅開獎　碩畢工程師「免頂尖考",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796002097.A.FB1.html",
+      "publishedAt": "2026-11-30T01:28:17Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
@@ -1042,6 +1028,105 @@
     },
     {
       "platform": "PTT",
+      "title": "[新聞] 標普500明年底上看1萬點？華爾街策略師看",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795996800.A.019.html",
+      "publishedAt": "2026-11-30T00:00:00Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 美防堵奏效？傳Kimi更新延宕 轉蒸餾谷歌M",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795962098.A.E05.html",
+      "publishedAt": "2026-11-29T14:21:38Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 外媒追查GB300流入中國 技嘉正式回應了",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795960875.A.54F.html",
+      "publishedAt": "2026-11-29T14:01:15Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] AI或已在密碼學取得重大突破！專家示警銀",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795953937.A.CA1.html",
+      "publishedAt": "2026-11-29T12:05:37Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 美國驚爆2年來最大銀行倒閉案！　近2000",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795944328.A.FAD.html",
+      "publishedAt": "2026-11-29T09:25:28Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 「AI股神」高喊抄底！稱Anthropic被嚴重",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795943441.A.DAE.html",
+      "publishedAt": "2026-11-29T09:10:41Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 疑炒股失利背債 高雄30歲男關房內...陳屍",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795939455.A.E87.html",
+      "publishedAt": "2026-11-29T08:04:15Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] Google擬向SpaceX租更多算力 馬斯克：GP",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795932449.A.CFD.html",
+      "publishedAt": "2026-11-29T06:07:29Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 選後台股行情來了？專家點名「2大補漲族",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1795922772.A.25D.html",
+      "publishedAt": "2026-11-29T03:26:12Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
       "title": "[新聞] 蘋果投入矽光子研發　進補台股14檔",
       "url": "https://www.ptt.cc/bbs/Stock/M.1795888346.A.78C.html",
       "publishedAt": "2026-11-28T17:52:26Z",
@@ -1049,10 +1134,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 36,
-      "pushLabel": "36",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -1063,10 +1145,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 5,
-      "pushLabel": "5",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -1122,61 +1201,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 寧德時代深港股齊跌 A股市值跌破萬億關口",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795833016.A.792.html",
-      "publishedAt": "2026-11-28T02:30:16Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 華碩推頂級行動工作站筆電 配備輝達超級",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795829086.A.7FA.html",
-      "publishedAt": "2026-11-28T01:24:46Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] DRAM價格漲勢恐提前反轉！TrendForce示",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795822960.A.F78.html",
-      "publishedAt": "2026-11-27T23:42:40Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 輝達高階Blackwell晶片流入大陸 出現在與",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795812862.A.CB5.html",
-      "publishedAt": "2026-11-27T20:54:22Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 主動ETF/外資共同買賣超排行 (11/27)",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1795807836.A.8DA.html",
-      "publishedAt": "2026-11-27T19:30:36Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1189,22 +1213,22 @@
     "個股熱度只統計有投資語境且非新聞轉貼的 G Top20 標題，不更改 G 排名或 TITAN 風控。"
   ],
   "semantic": {
-    "status": "cached",
+    "status": "verified",
     "model": "gemini-3.5-flash-lite",
-    "inferenceCalls": 0,
+    "inferenceCalls": 1,
     "cachedClassifications": 9,
-    "newlyClassified": 0,
+    "newlyClassified": 5,
     "unclassified": 0,
-    "updatedAt": "2026-11-29T17:42:31.586Z",
+    "updatedAt": "2026-11-30T02:40:02.256Z",
     "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 9,
-    "classifiedCount": 9,
-    "investmentCount": 2,
+    "candidateCount": 14,
+    "classifiedCount": 14,
+    "investmentCount": 3,
     "bullish": 1,
     "bearish": 0,
-    "neutral": 1,
-    "originalRuleCount": 9,
+    "neutral": 2,
+    "originalRuleCount": 14,
     "noTrade": true
   }
 }
