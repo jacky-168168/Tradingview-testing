@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-03T02:35:40.220324Z",
+  "generatedAt": "2026-12-03T05:01:24.199640Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 14,
+      "freshCount": 15,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 4,
-      "pushLabelsFound": 5
+      "boardFreshCount": 6,
+      "pushLabelsFound": 8
     },
     "Bluesky": {
       "status": "ok",
@@ -43,34 +43,34 @@
     },
     "新聞": {
       "status": "ok",
-      "freshCount": 69
+      "freshCount": 68
     }
   },
   "social": {
-    "sample": 22,
+    "sample": 20,
     "bull": 1,
     "bear": 0,
-    "neutral": 21,
+    "neutral": 19,
     "directional": 1,
     "status": "已有樣本｜偏多討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
     "rawSample": 80,
-    "investmentDiscussion": 22,
-    "originalDiscussion": 22,
+    "investmentDiscussion": 20,
+    "originalDiscussion": 20,
     "repostedNews": 51,
-    "unrelated": 7,
+    "unrelated": 9,
     "platformCounts": {
       "PTT": 3,
-      "Bluesky": 19,
+      "Bluesky": 17,
       "Threads": 0,
       "Instagram": 0
     }
   },
   "news": {
-    "sample": 69,
+    "sample": 68,
     "bull": 2,
     "bear": 2,
-    "neutral": 65,
+    "neutral": 64,
     "directional": 4,
     "status": "已有樣本｜多空討論接近",
     "method": "只要有一篇有效公開貼文就視為已有樣本；關鍵詞僅供觀察，篇數少不代表市場共識，也不是留言全文分析"
@@ -81,6 +81,45 @@
     "method": "僅 G 前20名、文章標題完全對上股票代號或公司名稱；無命中不列榜。至少3篇非新聞轉載且價量延伸才顯示過熱觀察，不代表買賣訊號"
   },
   "items": [
+    {
+      "platform": "Bluesky",
+      "title": "📢 聯發科與Ayar Labs今天宣布，成功完成多款以台積電緊湊型通用光子引擎（COUPE）平台開發的光學引擎設計定案，這是邁向首批晶片送樣客戶評估的關鍵里程碑。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3qdzh3flj2v",
+      "publishedAt": "2026-12-03T03:38:39.885051Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[標的] 2495.TW 普安 異地備份 中長多",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796266950.A.676.html",
+      "publishedAt": "2026-12-03T03:02:30Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 14,
+      "pushLabel": "14",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 00992B首配出爐！年配息逾12％、12月15日",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796266927.A.EFB.html",
+      "publishedAt": "2026-12-03T03:02:07Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 3,
+      "pushLabel": "3",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
     {
       "platform": "Bluesky",
       "title": "📢 台股早盤震盪漲逾200點 台積電走低 Rti 中央廣播電臺",
@@ -111,8 +150,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 7,
-      "pushLabel": "7",
+      "pushScore": 28,
+      "pushLabel": "28",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -209,8 +248,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 66,
-      "pushLabel": "66",
+      "pushScore": 100,
+      "pushLabel": "爆",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1117,66 +1156,15 @@
         "evidence": "股票是不是應該重新實體化了？",
         "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
       }
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳離開眾院不發一語　稱「我不記得了",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796179137.A.E29.html",
-      "publishedAt": "2026-12-02T02:38:57Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "Bluesky",
-      "title": "📢 熱門主動式ETF統一台股增長（00981A）最新發出收益分配公告，每受益權單位預估配發新台幣0.47元，較前1季的0.63元減少約25.4%，為掛牌以來股息首次縮水。",
-      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3nnb3425j2b",
-      "publishedAt": "2026-12-02T01:46:00.225395Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "新聞轉載",
-        "stance": "中立／難判",
-        "emotion": "中性／難判",
-        "confidence": "高",
-        "evidence": "📢 熱門主動式ETF統一台股增長（00981A）最新發出收益分配公告",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "Bluesky",
-      "title": "📢 台股今天開高震盪走高，加權指數以42262.38點開出，站上42000點關卡，早盤最高來到42655.36點，上漲1115.32點；權王台積電上漲65元，為2345元。",
-      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3nnalqkt32q",
-      "publishedAt": "2026-12-02T01:45:44.119923Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "新聞轉載",
-        "stance": "中立／難判",
-        "emotion": "中性／難判",
-        "confidence": "高",
-        "evidence": "📢 台股今天開高震盪走高，加權指數以42262.38點開出",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "【最新】12 3早盤：利多消息為什麼股價沒反應 #台股 #台積電 #股市分析 #理財 #投資  #台股行情  #股市",
-      "url": "https://www.youtube.com/watch?v=gKimSs5Qq4s",
-      "publishedAt": "2026-12-03T02:24:21Z",
-      "sourceName": "黑板財經課",
+      "title": "台股彈７千點還有逃命潮？張大文抄底 #景碩 漲50% #國巨 漲40％！｜20261203 #張大文",
+      "url": "https://www.youtube.com/watch?v=tOf5qLfLn6A",
+      "publishedAt": "2026-12-03T04:57:23Z",
+      "sourceName": "理財周刊+",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1524,8 +1512,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 66,
-      "pushLabel": "66",
+      "pushScore": 100,
+      "pushLabel": "爆",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1538,8 +1526,22 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 7,
-      "pushLabel": "7",
+      "pushScore": 28,
+      "pushLabel": "28",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 00992B首配出爐！年配息逾12％、12月15日",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796266927.A.EFB.html",
+      "publishedAt": "2026-12-03T03:02:07Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 3,
+      "pushLabel": "3",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1915,17 +1917,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳離開眾院不發一語　稱「我不記得了",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796179137.A.E29.html",
-      "publishedAt": "2026-12-02T02:38:57Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1938,22 +1929,22 @@
     "個股熱度只統計有投資語境且非新聞轉貼的 G Top20 標題，不更改 G 排名或 TITAN 風控。"
   ],
   "semantic": {
-    "status": "verified",
+    "status": "cached",
     "model": "gemini-3.5-flash-lite",
-    "inferenceCalls": 1,
-    "cachedClassifications": 19,
-    "newlyClassified": 3,
+    "inferenceCalls": 0,
+    "cachedClassifications": 20,
+    "newlyClassified": 0,
     "unclassified": 0,
-    "updatedAt": "2026-12-03T02:35:43.531Z",
+    "updatedAt": "2026-12-03T05:01:27.756Z",
     "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 22,
-    "classifiedCount": 22,
+    "candidateCount": 20,
+    "classifiedCount": 20,
     "investmentCount": 2,
     "bullish": 0,
     "bearish": 0,
     "neutral": 2,
-    "originalRuleCount": 22,
+    "originalRuleCount": 20,
     "noTrade": true
   }
 }
