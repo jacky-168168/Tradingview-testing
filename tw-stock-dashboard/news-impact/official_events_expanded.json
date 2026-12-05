@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-04T21:28:14+08:00",
+  "generatedAt": "2026-12-05T16:06:05+08:00",
   "status": "partial",
   "sourceIndexStatus": {
     "US_ELECTION_STATUTE": {
@@ -55,7 +55,7 @@
     },
     "ALFRED:50": {
       "status": "ok",
-      "parsed": 866,
+      "parsed": 867,
       "url": "https://alfred.stlouisfed.org/release/downloaddates?ff=txt&rid=50"
     },
     "ALFRED:46": {
@@ -209,9 +209,9 @@
     "FOMC:2004": "ValueError: no matching official release links parsed",
     "FOMC:2005": "ValueError: no matching official release links parsed"
   },
-  "fetchTotal": 6276,
+  "fetchTotal": 6277,
   "sourceCount": 38,
-  "count": 6296,
+  "count": 6297,
   "countsByCategory": {
     "CPI": 15,
     "CPI資料更新": 952,
@@ -224,7 +224,7 @@
     "工業生產資料更新": 1070,
     "美國選舉": 44,
     "零售銷售資料更新": 758,
-    "非農就業資料更新": 866
+    "非農就業資料更新": 867
   },
   "method": "Source-linked BLS archived releases and Fed policy statements; ALFRED historical data vintages separately categorized because they can include revisions. U.S. federal voting dates since 1940 derived from statutes and counted once per even year. Deduplicated by category/date; no election result, timestamp, or consensus surprise inferred.",
   "limitations": [
@@ -113050,6 +113050,24 @@
       "title": "美國 職缺與勞動流動 資料更新或修訂日（ALFRED）",
       "source": "ALFRED / Federal Reserve Bank of St. Louis",
       "sourceUrl": "https://alfred.stlouisfed.org/release/downloaddates?ff=txt&rid=192",
+      "publishedBy": "BLS",
+      "evidence": "ALFRED download of release date history; may include later revised data. This date does not establish the main release, consensus surprise or any new information to the market.",
+      "directionKnown": false,
+      "primaryReleaseVerified": false,
+      "calendarKind": "alfred_historical_vintage",
+      "catalogOrigin": "fresh_archive"
+    },
+    {
+      "id": "alfred-release-50-2026-12-04",
+      "category": "非農就業資料更新",
+      "subtype": "歷史資料發布／修訂日期（未辨認首次公告）",
+      "date": "2026-12-04",
+      "timezone": "America/New_York",
+      "localTime": null,
+      "timeAccuracy": "date_only_vintage_or_revision",
+      "title": "美國 就業情勢／非農 資料更新或修訂日（ALFRED）",
+      "source": "ALFRED / Federal Reserve Bank of St. Louis",
+      "sourceUrl": "https://alfred.stlouisfed.org/release/downloaddates?ff=txt&rid=50",
       "publishedBy": "BLS",
       "evidence": "ALFRED download of release date history; may include later revised data. This date does not establish the main release, consensus surprise or any new information to the market.",
       "directionKnown": false,
