@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-05T07:37:40.587279Z",
+  "generatedAt": "2026-12-05T08:57:31.208481Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 14,
+      "freshCount": 12,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 6,
-      "pushLabelsFound": 11
+      "boardFreshCount": 7,
+      "pushLabelsFound": 14
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 42,
+      "freshCount": 40,
       "queryHealth": {
         "queriesAttempted": 12,
         "queriesSucceeded": 12,
@@ -49,16 +49,16 @@
   "social": {
     "sample": 20,
     "bull": 0,
-    "bear": 0,
-    "neutral": 20,
-    "directional": 0,
-    "status": "已有樣本｜尚無明確多空方向",
+    "bear": 1,
+    "neutral": 19,
+    "directional": 1,
+    "status": "已有樣本｜偏空討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
     "rawSample": 80,
     "investmentDiscussion": 20,
     "originalDiscussion": 20,
-    "repostedNews": 50,
-    "unrelated": 10,
+    "repostedNews": 48,
+    "unrelated": 12,
     "platformCounts": {
       "PTT": 4,
       "Bluesky": 16,
@@ -82,6 +82,93 @@
   },
   "items": [
     {
+      "platform": "Bluesky",
+      "title": "📢 美國總統川普今天出席台積電亞利桑那州廠第5期擴廠工程動土典禮。美媒報導，儘管台積電持續擴大在美投資，美國科技企業目前仍高度仰賴台灣生產先進晶片。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3vwmbxoc527",
+      "publishedAt": "2026-12-05T08:54:38.116577Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "📢 美國總統川普今天出席台積電亞利桑那州廠第5期擴廠工程動土典禮。美媒報導",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796460637.A.E30.html",
+      "publishedAt": "2026-12-05T08:50:37Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 5,
+      "pushLabel": "5",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "川普出席台積電亞利桑那州擴廠動土　金色鏟子帶上空軍一號[影] | 國際 | 中央社 CNA www.cna.com.tw/news/aopl/20...",
+      "url": "https://bsky.app/profile/gev.bsky.social/post/3n3vubhxyx22s",
+      "publishedAt": "2026-12-05T08:12:47.871000Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📊 60 秒睇晒重點同影響： 台股重挫逾千點後零股閃崩｜12檔權值股跌停一文睇 一句講曬：台股12月4日重挫逾千點，收市後盤後零股交易驚現「閃崩」——富邦金、國泰金、鴻海、聯電等12檔大型權值股全部以跌停價成交，一度傳「外資系統出包」，證交所澄清是正常撮合。12月7日上路的零股新制只優化盤中，盤後閃崩陷阱仍在。 #",
+      "url": "https://bsky.app/profile/hktvnews.com/post/3n3vtd4tjso2f",
+      "publishedAt": "2026-12-05T07:55:46Z",
+      "stance": "偏空",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "台股重挫逾千點後零股閃崩｜12檔權值股跌停一文睇",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 台積電美國亞利桑那州廠第5期工程動土，專家表示，台積電全球化布局目前未見削弱台灣優勢，反而有助鞏固國際客戶訂單，未來有望形成「台灣率先研發、美國跟進擴產」互補分工模式。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3vtcpqsjt2v",
+      "publishedAt": "2026-12-05T07:55:35.788058Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 輝達因內控重大缺失延後提交季度財報，股價4日挫逾7%。富邦投顧董事長陳奕光接受中央社記者訪問表示，預期下週一台股開盤將面臨考驗，12月16日台指期結算前，不排除跌破4萬點，不過台股基本面良好，維持明年底挑戰5萬5000點的看法，只是「過程將較為顛簸」。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3vsdqvuhj2r",
+      "publishedAt": "2026-12-05T07:38:16.829077Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
       "platform": "PTT",
       "title": "[新聞] 陸搶輝達晶片 訂單量逾千萬顆！麗臺、微",
       "url": "https://www.ptt.cc/bbs/Stock/M.1796456023.A.E88.html",
@@ -91,8 +178,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 5,
-      "pushLabel": "5",
+      "pushScore": 51,
+      "pushLabel": "51",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -105,8 +192,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 6,
-      "pushLabel": "6",
+      "pushScore": 22,
+      "pushLabel": "22",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -144,8 +231,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 46,
-      "pushLabel": "46",
+      "pushScore": 52,
+      "pushLabel": "52",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -158,8 +245,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 43,
-      "pushLabel": "43",
+      "pushScore": 45,
+      "pushLabel": "45",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1071,99 +1158,15 @@
         "evidence": "台股今天受費城半導體上漲3.9%激勵開高，隨後指數震盪走低",
         "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
       }
-    },
-    {
-      "platform": "Bluesky",
-      "title": "📢 台股今天跌1079.63點，收在40963.46點，成交值新台幣8507.67億元。三大法人外資及陸資賣超、投信買超、自營商賣超，合計賣超411.47億元。",
-      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n3thdzn3fr2r",
-      "publishedAt": "2026-12-04T09:16:15.342804Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "新聞轉載",
-        "stance": "中立／難判",
-        "emotion": "中性／難判",
-        "confidence": "高",
-        "evidence": "台股今天跌1079.63點，收在40963.46點",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 川普：共和黨可放手調查黃仁勳 不排除改",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796374626.A.2FC.html",
-      "publishedAt": "2026-12-04T08:57:06Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 3293 鈊象 115年11月營收",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796374136.A.D3E.html",
-      "publishedAt": "2026-12-04T08:48:56Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "Bluesky",
-      "title": "台股今天是怎樣 我真ㄉ受夠貧窮ㄌ",
-      "url": "https://bsky.app/profile/overwhelmedbear.bsky.social/post/3n3tet6stas2h",
-      "publishedAt": "2026-12-04T08:31:02.904000Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "投資意見",
-        "stance": "偏空",
-        "emotion": "恐慌",
-        "confidence": "高",
-        "evidence": "台股今天是怎樣 我真ㄉ受夠貧窮ㄌ",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳曾握「美核武機密」高階許可！婚外",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796373059.A.5DE.html",
-      "publishedAt": "2026-12-04T08:30:59Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 2313華通 11月營收",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796372462.A.C7F.html",
-      "publishedAt": "2026-12-04T08:21:02Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "2026.12.07(日)台指期&小道瓊關鍵價 #關鍵價 #導航 #台指期 #台指期貨 #Price-Compass #短線 #中線 #長線 #台指 #小道瓊 #轉弱 #偏空 #翻空 #轉強 #偏多",
-      "url": "https://www.youtube.com/watch?v=_dtaedtNqIU",
-      "publishedAt": "2026-12-05T07:09:07Z",
-      "sourceName": "關鍵價導航",
+      "title": "99% 只盯著 #台積電 真正收美金的是誰？",
+      "url": "https://www.youtube.com/watch?v=F21IumxxVoM",
+      "publishedAt": "2026-12-05T08:26:50Z",
+      "sourceName": "北海",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1525,8 +1528,22 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 46,
-      "pushLabel": "46",
+      "pushScore": 52,
+      "pushLabel": "52",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 陸搶輝達晶片 訂單量逾千萬顆！麗臺、微",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796456023.A.E88.html",
+      "publishedAt": "2026-12-05T07:33:43Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 51,
+      "pushLabel": "51",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1539,8 +1556,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 43,
-      "pushLabel": "43",
+      "pushScore": 45,
+      "pushLabel": "45",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1553,15 +1570,15 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 6,
-      "pushLabel": "6",
+      "pushScore": 22,
+      "pushLabel": "22",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
       "platform": "PTT",
-      "title": "[新聞] 陸搶輝達晶片 訂單量逾千萬顆！麗臺、微",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796456023.A.E88.html",
-      "publishedAt": "2026-12-05T07:33:43Z",
+      "title": "[新聞] 川普再喊最高稅率300%：全球欺負美國多年",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1796460637.A.E30.html",
+      "publishedAt": "2026-12-05T08:50:37Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
@@ -1944,17 +1961,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 1204 上市櫃股票週轉率排行",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796382059.A.62F.html",
-      "publishedAt": "2026-12-04T11:00:59Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1967,20 +1973,20 @@
     "個股熱度只統計有投資語境且非新聞轉貼的 G Top20 標題，不更改 G 排名或 TITAN 風控。"
   ],
   "semantic": {
-    "status": "cached",
+    "status": "verified",
     "model": "gemini-3.5-flash-lite",
-    "inferenceCalls": 0,
-    "cachedClassifications": 20,
-    "newlyClassified": 0,
+    "inferenceCalls": 1,
+    "cachedClassifications": 18,
+    "newlyClassified": 2,
     "unclassified": 0,
-    "updatedAt": "2026-12-05T07:37:44.146Z",
+    "updatedAt": "2026-12-05T08:57:35.587Z",
     "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
     "candidateCount": 20,
     "classifiedCount": 20,
-    "investmentCount": 6,
+    "investmentCount": 5,
     "bullish": 0,
-    "bearish": 4,
+    "bearish": 3,
     "neutral": 2,
     "originalRuleCount": 20,
     "noTrade": true
