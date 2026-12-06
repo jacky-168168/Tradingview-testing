@@ -257,7 +257,7 @@ def optimize(bars, fee=FEE_RATE, tax=DAYTRADE_TAX_RATE):
             "validation": oos["stats"], "candidates": candidates}
 
 
-def report(path):
+def report(path, symbol="UNKNOWN"):
     bars = load_bars(path, require_mode_b=True)
     base = simulate(bars)
     opt = optimize(bars)
@@ -265,7 +265,7 @@ def report(path):
         "version": VERSION, "strategy": "Extreme Reversal Hunter v3.3.7 B original, 1m",
         "source": "user-exported TradingView CSV; original confirmed events, NOT Python-derived signals",
         "generated_at_utc": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "symbol": "6488", "first_date": bars[0]["date"], "last_date": bars[-1]["date"],
+        "symbol": symbol, "first_date": bars[0]["date"], "last_date": bars[-1]["date"],
         "total_bars": len(bars),
         "rules": {"long": "RH_LONG formal BOTTOM", "short": "RH_SHORT formal TOP",
                   "entry_execution": "next available bar OPEN", "entry_window": "09:00-10:30 Asia/Taipei",
@@ -285,8 +285,9 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--csv", required=True, help="Original TradingView CSV with B-mode evidence")
     parser.add_argument("--output", required=True)
+    parser.add_argument("--symbol", default="UNKNOWN", help="Stock ticker (e.g. 6488)")
     args = parser.parse_args()
-    result = report(args.csv)
+    result = report(args.csv, args.symbol)
     target = Path(args.output)
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
