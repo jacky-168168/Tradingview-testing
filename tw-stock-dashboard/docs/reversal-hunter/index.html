@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reversal Hunter｜台股當沖訓練與參數研究</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1220;--panel:#131f32;--line:#293b53;--muted:#8da4ba;--ink:#e5eef8;--green:#38d9aa;--red:#ff7b8e;--gold:#ffcc74}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 system-ui,"Microsoft JhengHei",sans-serif}header,main{max-width:1340px;margin:auto;padding:20px}header{display:flex;justify-content:space-between;gap:12px;align-items:center;border-bottom:1px solid var(--line)}h1{font-size:24px;margin:0}h2{font-size:17px;margin:0 0 13px}p{margin:7px 0;color:var(--muted)}a{color:#9ccbff}.pill{padding:5px 10px;border-radius:30px;border:1px solid var(--line);color:var(--gold);font-size:12px}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.card{background:var(--panel);padding:17px;border:1px solid var(--line);border-radius:12px;min-width:0}.wide{grid-column:span 4}.half{grid-column:span 2}.label{font-size:12px;color:var(--muted)}.value{font-size:25px;font-weight:700;margin-top:4px;overflow-wrap:anywhere}.green{color:var(--green)}.red{color:var(--red)}button,input,select{background:#0b172a;color:var(--ink);border:1px solid #3e536b;padding:9px;border-radius:7px}button{cursor:pointer}button.primary{background:#176f65;border-color:#249985;font-weight:700}button:hover{filter:brightness(1.15)}.controls{display:flex;flex-wrap:wrap;gap:13px;align-items:end}.field{display:flex;flex-direction:column;gap:5px}.field small{color:var(--muted)}table{border-collapse:collapse;width:100%;font-size:13px}td,th{text-align:left;padding:9px;border-bottom:1px solid var(--line)}th{color:var(--muted);font-weight:500}table{min-width:600px}.scroll{overflow:auto;max-height:410px}canvas{width:100%;height:330px;background:#0b1728;border-radius:9px}#status{color:var(--gold);font-size:13px}#reportStatus{font-size:12px;color:var(--muted)}.note{font-size:12px;color:var(--muted)}@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.wide{grid-column:span 2}.half{grid-column:span 2}}@media(max-width:520px){header{flex-direction:column;align-items:flex-start}.grid{grid-template-columns:1fr}.wide,.half{grid-column:span 1}.value{font-size:21px}}
+</style></head>
+<body>
+<header><div><h1>Reversal Hunter｜AI 台股當沖研究中心</h1><p>v3.3.7 B 原版連續・1 分 K・正式 TOP/BOTTOM・人工 vs 自動策略研究</p></div><div class="pill">純研究／不連接券商下單</div></header>
+<main><div class="grid">
+<div class="card wide"><h2>資料匯入與回測控制</h2>
+<div class="controls">
+<label class="field">TradingView 原始 CSV（只在你的瀏覽器分析）<input type="file" id="csvfile" accept=".csv,text/csv"></label>
+<label class="field">ATR 停損倍率<input type="number" id="mult" value="1.5" min=".25" max="8" step=".25"></label>
+<label class="field">停利 R 倍數<input type="number" id="rr" value="2" min=".5" max="10" step=".5"></label>
+<button class="primary" id="run">執行回測</button><button id="opt">研究 20 組參數</button><button id="download">匯出本機報告</button></div>
+<p class="note">必須含 time／OHLC／RH_LONG／RH_SHORT／RH_ATR14／計算模式 A=1 B=2（B=2）。所有時間以台灣時間處理。原始 CSV 不會上傳 GitHub。</p>
+<div id="status">請選擇你從 TradingView 匯出的 Reversal Hunter B 模式 CSV。</div>
+<div id="reportStatus">GitHub Actions 研究報告：讀取中</div>
+</div>
+<div class="card"><div class="label">已結交易</div><div id="count" class="value">—</div></div>
+<div class="card"><div class="label">淨損益（NT$）</div><div id="pnl" class="value">—</div></div>
+<div class="card"><div class="label">勝率</div><div id="wr" class="value">—</div></div>
+<div class="card"><div class="label">最大浮動權益回撤</div><div id="dd" class="value">—</div></div>
+<div class="card wide">
+<h2>回放日 K 線（真實歷史 CSV，進出場模擬標記）</h2>
+<div class="controls"><label class="field">交易日<select id="day"></select></label><span class="note">綠三角 = 模擬多單進場；紅三角 = 模擬空單進場；不代表真實可成交</span></div>
+<canvas id="chart" width="1200" height="330"></canvas>
+</div>
+<div class="card half"><h2>交易規則與資料品質</h2><p><b>B 原版連續</b>：沿用 TradingView 匯出的已確認訊號，網頁不重新猜測 TOP/BOTTOM。</p><p>進場成交：正式確認的下一根現存 K 線開盤，限 <b>09:00–10:30（含 10:30）</b>；停損 ATR×1.5、停利 2R、13:20 開盤強平。</p><p>同根觸及 SL/TP 視為先停損；跳空穿越停損採實際開盤價；每筆 1 張，無加碼、無即時反手。</p><p>手續費每側 0.1425%，股票當沖賣出交易稅 0.15%；不含借券成本、最低費與滑價。</p><div id="quality" class="note">尚未載入資料</div></div>
+<div class="card half"><h2>參數搜尋（訓練／樣本外分離）</h2><p>測試 ATR 1／1.25／1.5／1.75／2 與 R 1.5／2／2.5／3，共 20 組。<b>只用前 70% 日期決定候選參數</b>，剩餘日期僅供驗證。</p><p id="optState">尚未執行。資料不足 30 天或樣本外交易太少時，只列探索結果，不提供實盤建議。</p><div class="scroll"><table><thead><tr><th>ATR</th><th>目標 R</th><th>訓練淨利</th><th>訓練回撤</th><th>訓練交易數</th></tr></thead><tbody id="candidates"></tbody></table></div></div>
+<div class="card wide"><h2>模擬成交明細</h2><div class="scroll"><table><thead><tr><th>日期</th><th>方向</th><th>訊號時間</th><th>進場時間</th><th>進價</th><th>出場時間</th><th>出價</th><th>原因</th><th>稅費後淨利</th></tr></thead><tbody id="trades"></tbody></table></div></div>
+</div><p class="note">GitHub Pages 是靜態網頁，不能充當 TradingView Webhook 接收伺服器；真正雲端接收須另設授權 HTTPS 服務。研究程式不會自行修改正式策略、不會自動交易。© Research prototype.</p></main>
+<script>
+"use strict";
+const E=id=>document.getElementById(id);
+let bars=[],trades=[],report=null;
+const F=(n,d=0)=>Number(n).toLocaleString("zh-TW",{maximumFractionDigits:d});
+function csvSplit(line){const cols=[];let cur="",q=false;for(let i=0;i<line.length;i++){let c=line[i];if(c==='"'){if(q&&line[i+1]==='"'){cur+='"';i++}else q=!q}else if(c===','&&!q){cols.push(cur);cur=""}else cur+=c}cols.push(cur);return cols}
+function parseCSV(text){
+ const lines=text.replace(/^\uFEFF/,"").trim().split(/\r?\n/), h=csvSplit(lines.shift());
+ const idx=k=>h.indexOf(k), mode=h.findIndex(x=>x.includes("計算模式 A=1 B=2"));
+ const must=["time","open","high","low","close","RH_LONG","RH_SHORT","RH_ATR14"];
+ for(const name of must)if(idx(name)<0)throw Error("缺少 "+name+"。請匯出有 RH 欄位的原始 CSV");
+ if(mode<0)throw Error("缺少 B 模式驗證欄位「計算模式 A=1 B=2」");
+ const all=lines.filter(Boolean).map((line,i)=>{
+  const c=csvSplit(line),n=k=>Number(c[idx(k)]), t=Number(c[idx("time")]);
+  if(!Number.isFinite(t))throw Error("第 "+(i+2)+" 行時間不正確");
+  if(Number(c[mode])!==2)throw Error("第 "+(i+2)+" 行不是 B 模式");
+  const at=new Date((t+28800)*1000).toISOString().slice(0,16).replace("T"," ");
+  const b={at,date:at.slice(0,10),time:at.slice(11),o:n("open"),h:n("high"),l:n("low"),c:n("close"),
+    long:n("RH_LONG")>0,short:n("RH_SHORT")>0,atr:n("RH_ATR14")};
+  if([b.o,b.h,b.l,b.c].some(x=>!Number.isFinite(x)||x<=0))throw Error("第 "+(i+2)+" 行價格錯誤");
+  if(b.long&&b.short)throw Error("第 "+(i+2)+" 行多空衝突");
+  if((b.long||b.short)&&!(b.atr>0))throw Error("第 "+(i+2)+" 行訊號缺 ATR");
+  return b
+ }).filter(b=>b.time>="09:00"&&b.time<="13:30").sort((a,b)=>a.at.localeCompare(b.at));
+ if(!all.length)throw Error("沒有台股日盤 1 分鐘資料");
+ for(let i=1;i<all.length;i++)if(all[i].at===all[i-1].at)throw Error("重複分鐘 "+all[i].at);
+ return all;
+}
+function byDay(bs){const r=new Map();for(const b of bs){if(!r.has(b.date))r.set(b.date,[]);r.get(b.date).push(b)}return r}
+function cost(en,ex,side){let gross=(ex-en)*1000*(side==="LONG"?1:-1);let fees=(en+ex)*1000*.001425;let tax=(side==="LONG"?ex:en)*1000*.0015;return {gross,fees,tax,net:gross-fees-tax}}
+function sim(bs,mult,rr,allowed=null){
+ let cash=0,all=[],peak=1e6,dd=0,quality=[],days=0;
+ for(const [date,rows] of byDay(bs)){
+  if(allowed&&!allowed.has(date))continue;
+  if(rows[0].time>"09:04"||rows.at(-1).time<"13:20"){quality.push(date+" 首尾資料不完整，已排除");continue}
+  days++;let pos=null,pending=null;
+  for(const b of rows){
+   const close=(price,reason)=>{
+    const cs=cost(pos.price,price,pos.side);cash+=cs.net;
+    all.push({...pos,exit_time:b.at,exit:price,reason,...cs});
+    pos=null;
+   };
+   if(pos&&b.time>="13:20")close(b.o,"13:20_FORCE");
+   if(pending){
+    if(!pos&&b.time>="09:00"&&b.time<="10:30"){
+     let d=pending.atr*mult, side=pending.side;
+     pos={date,side,signal_time:pending.time,entry_time:b.at,price:b.o,stop:b.o+(side==="LONG"?-d:d),target:b.o+(side==="LONG"?d*rr:-d*rr)};
+    }pending=null;
+   }
+   if(pos){
+    let L=pos.side==="LONG",s=pos.stop,t=pos.target;
+    if(L?b.o<=s:b.o>=s)close(b.o,"STOP_GAP");
+    else if(L?b.o>=t:b.o<=t)close(t,"TARGET_GAP");
+    else if(L?b.l<=s:b.h>=s)close(s,"ATR_STOP");
+    else if(L?b.h>=t:b.l<=t)close(t,"2R_TARGET");
+   }
+   let equity=1e6+cash+(pos?cost(pos.price,b.c,pos.side).net:0);peak=Math.max(peak,equity);dd=Math.max(dd,peak-equity);
+   if((b.long||b.short)&&b.time<"13:20"&&!pos)pending={side:b.long?"LONG":"SHORT",atr:b.atr,time:b.at};
+  }
+  if(pos)throw Error(date+" 未能在尾盤平倉；請檢查資料");
+ }
+ const wins=all.filter(t=>t.net>0),loss=all.filter(t=>t.net<0);
+ return {trades:all,days,quality,stats:{n:all.length,pnl:all.reduce((s,t)=>s+t.net,0),winrate:all.length?wins.length/all.length*100:null,pf:loss.length?wins.reduce((s,t)=>s+t.net,0)/Math.abs(loss.reduce((s,t)=>s+t.net,0)):null,dd}};
+}
+function cell(row,value){const e=document.createElement("td");e.textContent=String(value);row.append(e)}
+function draw(){
+ const canvas=E("chart"),cx=canvas.getContext("2d"),d=E("day").value,day=bars.filter(x=>x.date===d);
+ cx.clearRect(0,0,canvas.width,canvas.height);if(!day.length)return;
+ const lo=Math.min(...day.map(b=>b.l)),hi=Math.max(...day.map(b=>b.h)),pad=30,w=canvas.width,h=canvas.height;
+ const x=i=>pad+(w-2*pad)*i/Math.max(day.length,1),y=p=>pad+(hi-p)/Math.max(hi-lo,.001)*(h-2*pad);
+ cx.strokeStyle="#34465f";cx.lineWidth=1;for(let i=0;i<=4;i++){cx.beginPath();cx.moveTo(0,pad+i*(h-2*pad)/4);cx.lineTo(w,pad+i*(h-2*pad)/4);cx.stroke()}
+ const bw=Math.max(1,(w-2*pad)/Math.max(day.length,1)*.65);
+ day.forEach((b,i)=>{let color=b.c>=b.o?"#37d9ac":"#ff7285";cx.strokeStyle=color;cx.fillStyle=color;cx.beginPath();cx.moveTo(x(i),y(b.h));cx.lineTo(x(i),y(b.l));cx.stroke();cx.fillRect(x(i)-bw/2,Math.min(y(b.o),y(b.c)),bw,Math.max(1,Math.abs(y(b.o)-y(b.c))))});
+ for(const t of trades.filter(x=>x.date===d)){let i=day.findIndex(b=>b.at===t.entry_time);if(i<0)continue;cx.fillStyle=t.side==="LONG"?"#37d9ac":"#ff7285";cx.beginPath();let a=x(i),b=y(t.price);cx.moveTo(a,b+(t.side==="LONG"?10:-10));cx.lineTo(a-6,b+(t.side==="LONG"?20:-20));cx.lineTo(a+6,b+(t.side==="LONG"?20:-20));cx.fill()}
+ cx.font="12px sans-serif";cx.fillStyle="#9eb2c9";cx.fillText(d+" / "+day.length+" 根 K",15,16);cx.fillText(F(hi,1),w-55,20);cx.fillText(F(lo,1),w-55,h-10);
+}
+function render(out){
+ report=out;trades=out.trades;let s=out.stats;
+ E("count").textContent=F(s.n);E("pnl").textContent=(s.pnl>=0?"+":"")+F(s.pnl,0);
+ E("pnl").className="value "+(s.pnl>=0?"green":"red");E("wr").textContent=s.winrate==null?"—":F(s.winrate,1)+"%";E("dd").textContent="NT$ "+F(s.dd);
+ E("quality").textContent=out.quality.length?out.quality.join("；"):"所有納入日期通過 09:04／13:20 資料範圍檢查";
+ const tb=E("trades");tb.replaceChildren();
+ for(const t of out.trades){let tr=document.createElement("tr");[t.date,t.side,t.signal_time,t.entry_time,F(t.price,2),t.exit_time,F(t.exit,2),t.reason,F(t.net)].forEach(v=>cell(tr,v));tb.append(tr)}
+ E("status").textContent="完成："+out.days+" 個交易日，"+s.n+" 筆模擬交易；資料僅在本機瀏覽器運算。";draw();
+}
+E("csvfile").addEventListener("change",async ev=>{try{bars=parseCSV(await ev.target.files[0].text());let days=[...byDay(bars).keys()];E("day").replaceChildren();for(const d of days){let op=document.createElement("option");op.value=d;op.textContent=d;E("day").append(op)}E("status").textContent="已載入 "+bars.length+" 根 K，"+days.length+" 日。按「執行回測」。";E("day").value=days.at(-1);draw()}catch(e){E("status").textContent="資料驗證失敗："+e.message}});
+E("run").onclick=()=>{try{if(!bars.length)throw Error("請先匯入 CSV");let m=Number(E("mult").value),rr=Number(E("rr").value);if(!(m>0&&rr>0))throw Error("參數需 > 0");render(sim(bars,m,rr))}catch(e){E("status").textContent=e.message}};
+E("day").onchange=draw;
+E("opt").onclick=()=>{
+ try{
+  if(!bars.length)throw Error("請先匯入 CSV");
+  let days=[...byDay(bars).entries()].filter(([d,x])=>x[0].time<="09:04"&&x.at(-1).time>="13:20").map(x=>x[0]);
+  if(days.length<2)throw Error("至少需要 2 個完整交易日才能劃分訓練與樣本外");
+  let cut=Math.min(days.length-1,Math.max(1,Math.floor(days.length*.7))),train=new Set(days.slice(0,cut)),test=new Set(days.slice(cut));
+  let list=[];for(const m of [1,1.25,1.5,1.75,2])for(const rr of [1.5,2,2.5,3]){let x=sim(bars,m,rr,train);let score=x.stats.pnl-x.stats.dd*1.5-(x.stats.n<3?1e6:0);list.push({m,rr,score,stats:x.stats})}
+  list.sort((a,b)=>b.score-a.score);
+  let best=list[0],oos=sim(bars,best.m,best.rr,test);
+  let qualified=days.length>=30&&best.stats.n>=30&&oos.stats.n>=15;
+  E("optState").textContent=(qualified?"候選可進入人工審核":"僅探索；日期或樣本數不足，不可自動採用")+"。訓練 "+cut+" 天，樣本外 "+(days.length-cut)+" 天。訓練選出 ATR "+best.m+"、R "+best.rr+"；樣本外淨利 NT$ "+F(oos.stats.pnl)+"，回撤 "+F(oos.stats.dd)+"。";
+  let tb=E("candidates");tb.replaceChildren();for(const x of list.slice(0,10)){let tr=document.createElement("tr");[x.m,x.rr,F(x.stats.pnl),F(x.stats.dd),x.stats.n].forEach(v=>cell(tr,v));tb.append(tr)}
+ }catch(e){E("optState").textContent=e.message}
+};
+E("download").onclick=()=>{if(!report){E("status").textContent="請先執行回測";return}let url=URL.createObjectURL(new Blob([JSON.stringify({rules:"Reversal Hunter B confirmed; 09:00-10:30; ATR/2R; 13:20",report},null,2)],{type:"application/json"}));let a=document.createElement("a");a.href=url;a.download="RH_local_research.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
+fetch("./report.json",{cache:"no-store"}).then(r=>r.ok?r.json():null).then(r=>{E("reportStatus").textContent=r&&r.version?"GitHub 排程最近研究："+r.last_date+"，"+r.baseline.stats.trades+" 筆，淨損益 NT$ "+F(r.baseline.stats.net_pnl):"雲端尚未配置合法歷史行情資料來源；仍可使用上方 CSV 本機回測。"}).catch(()=>{E("reportStatus").textContent="雲端研究報告未發布；本機 CSV 回測仍可使用"});
+</script></body></html>

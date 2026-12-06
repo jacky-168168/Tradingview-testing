@@ -1,0 +1,85 @@
+name: RH v3.3.7 B Daytrade Research
+
+on:
+  pull_request:
+    paths:
+      - "tw-stock-dashboard/rh-research/**"
+      - "tw-stock-dashboard/docs/reversal-hunter/**"
+      - ".github/workflows/rh-daytrade-research.yml"
+  push:
+    branches: [main]
+    paths:
+      - "tw-stock-dashboard/rh-research/**"
+      - ".github/workflows/rh-daytrade-research.yml"
+  workflow_dispatch:
+  schedule:
+    # 18:47 Taipei, Mon-Fri (UTC +8); GitHub's scheduler is best-effort.
+    - cron: "47 10 * * 1-5"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rh-research-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate Python and trade-engine regression tests
+        run: |
+          python -m compileall -q tw-stock-dashboard/rh-research
+          python -m unittest discover -s tw-stock-dashboard/rh-research -p 'test_*.py' -v
+      - name: Validate standalone research browser JavaScript
+        run: node tw-stock-dashboard/rh-research/test_dashboard.cjs
+
+  evaluate:
+    needs: test
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fetch explicitly authorized historical data (optional)
+        env:
+          RH_DATA_URL: ${{ secrets.RH_DATA_URL }}
+          RH_DATA_TOKEN: ${{ secrets.RH_DATA_TOKEN }}
+          RH_CSV_PATH: .rh-private/data.csv
+        run: python tw-stock-dashboard/rh-research/fetch_data.py
+      - name: Run baseline and walk-forward candidate search
+        if: hashFiles('.rh-private/data.csv') != ''
+        run: |
+          python tw-stock-dashboard/rh-research/engine.py \
+            --csv .rh-private/data.csv \
+            --output .rh-private/report.json \
+            --symbol "${{ vars.RH_SYMBOL || 'UNKNOWN' }}"
+      - name: Explain no-data state
+        if: hashFiles('.rh-private/data.csv') == ''
+        run: echo "NO DATA / NO BACKTEST. Set the RH_DATA_URL and RH_DATA_TOKEN secrets for an authorized CSV feed."
+      # Intentionally avoid publishing CSV or strategy results by default.
+      - name: Publish report only on explicit opt-in
+        if: hashFiles('.rh-private/report.json') != '' && vars.RH_PUBLISH_RESULTS == 'true'
+        run: |
+          cp .rh-private/report.json tw-stock-dashboard/docs/reversal-hunter/report.json
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add tw-stock-dashboard/docs/reversal-hunter/report.json
+          if ! git diff --cached --quiet; then
+            git commit -m "RH research report (review-only; not strategy changes)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Delete private runner data
+        if: always()
+        run: rm -rf .rh-private
