@@ -17,6 +17,8 @@
 ## GitHub Actions 設定
 Workflow：.github/workflows/rh-daytrade-research.yml。合併後工作日 18:47 Asia/Taipei 排程（best effort），未配置資料源時只執行測試，顯示 NO DATA，不生成虛構研究成果。
 
+請另在 Repository Variables 設定 RH_SYMBOL（例：6488），供報表正確顯示股票代碼。未設定時報表顯示 UNKNOWN，不能當成已識別股票。
+
 需由使用者在 Actions Secrets 設定：
 - RH_DATA_URL：有權使用的 HTTPS 供應商歷史 CSV 端點，非未授權 TradingView 抓取連結。
 - RH_DATA_TOKEN：如有需要，該供應商授權的 Bearer Token。
@@ -29,7 +31,7 @@ Workflow：.github/workflows/rh-daytrade-research.yml。合併後工作日 18:47
 python -m unittest discover -s tw-stock-dashboard/rh-research -p test_*.py -v
 
 若電腦已有 TradingView B 模式完整匯出 CSV：
-python tw-stock-dashboard/rh-research/engine.py --csv "TPEX_6488, 1 (1).csv" --output private-report.json
+python tw-stock-dashboard/rh-research/engine.py --csv "TPEX_6488, 1 (1).csv" --output private-report.json --symbol 6488
 
 輸出的 private-report.json 不要直接提交到公有庫。
 
