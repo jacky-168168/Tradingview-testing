@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-09T07:39:27+08:00",
+  "generatedAt": "2026-12-09T19:44:14+08:00",
   "status": "descriptive",
-  "predictionRecords": 216,
+  "predictionRecords": 223,
   "historyEventRecords": 2400,
   "predictionVersionCurrent": "2026-11-09-v1.3",
   "minN": 30,
@@ -23,47 +23,89 @@
     "Confidence bounds assume independent trials but event correlations can make them too narrow; read as descriptive uncertainty only."
   ],
   "audit": {
-    "trackedEventAssetSignals": 1601,
-    "maturedObservationCount": 1571,
-    "pendingHorizonCount": 2080,
-    "excludedLateHorizonCount": 1152,
-    "currentArchiveMaturedCount": 1353,
-    "retainedOlderObservationCount": 218,
-    "newObservationCount": 125
+    "trackedEventAssetSignals": 1655,
+    "maturedObservationCount": 1761,
+    "pendingHorizonCount": 2037,
+    "excludedLateHorizonCount": 1167,
+    "currentArchiveMaturedCount": 1533,
+    "retainedOlderObservationCount": 228,
+    "newObservationCount": 190
   },
   "byAsset": [
     {
       "asset": "美股S&P500",
       "horizon": "1D",
-      "n": 106,
-      "wins": 57,
+      "n": 128,
+      "wins": 58,
+      "losses": 70,
+      "flat": 0,
+      "uniquePublishingDates": 27,
+      "status": "descriptive_only",
+      "winRatePct": 45.31,
+      "wilson95Pct": [
+        36.95,
+        53.95
+      ]
+    },
+    {
+      "asset": "美股S&P500",
+      "horizon": "5D",
+      "n": 101,
+      "wins": 71,
+      "losses": 30,
+      "flat": 0,
+      "uniquePublishingDates": 22,
+      "status": "descriptive_only",
+      "winRatePct": 70.3,
+      "wilson95Pct": [
+        60.77,
+        78.33
+      ]
+    },
+    {
+      "asset": "美股S&P500",
+      "horizon": "20D",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "flat": 0,
+      "uniquePublishingDates": 0,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "asset": "NASDAQ",
+      "horizon": "1D",
+      "n": 128,
+      "wins": 55,
+      "losses": 73,
+      "flat": 0,
+      "uniquePublishingDates": 27,
+      "status": "descriptive_only",
+      "winRatePct": 42.97,
+      "wilson95Pct": [
+        34.72,
+        51.63
+      ]
+    },
+    {
+      "asset": "NASDAQ",
+      "horizon": "5D",
+      "n": 101,
+      "wins": 52,
       "losses": 49,
       "flat": 0,
-      "uniquePublishingDates": 24,
+      "uniquePublishingDates": 22,
       "status": "descriptive_only",
-      "winRatePct": 53.77,
+      "winRatePct": 51.49,
       "wilson95Pct": [
-        44.32,
-        62.97
+        41.86,
+        61.0
       ]
     },
     {
-      "asset": "美股S&P500",
-      "horizon": "5D",
-      "n": 98,
-      "wins": 70,
-      "losses": 28,
-      "flat": 0,
-      "uniquePublishingDates": 21,
-      "status": "descriptive_only",
-      "winRatePct": 71.43,
-      "wilson95Pct": [
-        61.81,
-        79.43
-      ]
-    },
-    {
-      "asset": "美股S&P500",
+      "asset": "NASDAQ",
       "horizon": "20D",
       "n": 0,
       "wins": 0,
@@ -75,75 +117,33 @@
       "wilson95Pct": null
     },
     {
-      "asset": "NASDAQ",
+      "asset": "台股",
       "horizon": "1D",
+      "n": 131,
+      "wins": 48,
+      "losses": 83,
+      "flat": 0,
+      "uniquePublishingDates": 27,
+      "status": "descriptive_only",
+      "winRatePct": 36.64,
+      "wilson95Pct": [
+        28.88,
+        45.16
+      ]
+    },
+    {
+      "asset": "台股",
+      "horizon": "5D",
       "n": 106,
-      "wins": 54,
-      "losses": 52,
-      "flat": 0,
-      "uniquePublishingDates": 24,
-      "status": "descriptive_only",
-      "winRatePct": 50.94,
-      "wilson95Pct": [
-        41.56,
-        60.26
-      ]
-    },
-    {
-      "asset": "NASDAQ",
-      "horizon": "5D",
-      "n": 98,
-      "wins": 51,
-      "losses": 47,
-      "flat": 0,
-      "uniquePublishingDates": 21,
-      "status": "descriptive_only",
-      "winRatePct": 52.04,
-      "wilson95Pct": [
-        42.26,
-        61.67
-      ]
-    },
-    {
-      "asset": "NASDAQ",
-      "horizon": "20D",
-      "n": 0,
-      "wins": 0,
-      "losses": 0,
-      "flat": 0,
-      "uniquePublishingDates": 0,
-      "status": "insufficient_independent_dates_or_n",
-      "winRatePct": null,
-      "wilson95Pct": null
-    },
-    {
-      "asset": "台股",
-      "horizon": "1D",
-      "n": 114,
-      "wins": 47,
-      "losses": 67,
-      "flat": 0,
-      "uniquePublishingDates": 24,
-      "status": "descriptive_only",
-      "winRatePct": 41.23,
-      "wilson95Pct": [
-        32.62,
-        50.41
-      ]
-    },
-    {
-      "asset": "台股",
-      "horizon": "5D",
-      "n": 102,
-      "wins": 51,
+      "wins": 55,
       "losses": 51,
       "flat": 0,
-      "uniquePublishingDates": 21,
+      "uniquePublishingDates": 22,
       "status": "descriptive_only",
-      "winRatePct": 50.0,
+      "winRatePct": 51.89,
       "wilson95Pct": [
-        40.47,
-        59.53
+        42.48,
+        61.17
       ]
     },
     {
@@ -161,73 +161,73 @@
     {
       "asset": "黃金",
       "horizon": "1D",
-      "n": 98,
-      "wins": 55,
-      "losses": 43,
+      "n": 119,
+      "wins": 58,
+      "losses": 61,
       "flat": 0,
-      "uniquePublishingDates": 24,
+      "uniquePublishingDates": 27,
       "status": "descriptive_only",
-      "winRatePct": 56.12,
+      "winRatePct": 48.74,
       "wilson95Pct": [
-        46.25,
-        65.53
+        39.94,
+        57.62
       ]
     },
     {
       "asset": "黃金",
       "horizon": "5D",
-      "n": 91,
-      "wins": 63,
-      "losses": 28,
-      "flat": 0,
-      "uniquePublishingDates": 21,
-      "status": "descriptive_only",
-      "winRatePct": 69.23,
-      "wilson95Pct": [
-        59.13,
-        77.77
-      ]
-    },
-    {
-      "asset": "黃金",
-      "horizon": "20D",
-      "n": 0,
-      "wins": 0,
-      "losses": 0,
-      "flat": 0,
-      "uniquePublishingDates": 0,
-      "status": "insufficient_independent_dates_or_n",
-      "winRatePct": null,
-      "wilson95Pct": null
-    },
-    {
-      "asset": "白銀",
-      "horizon": "1D",
-      "n": 90,
-      "wins": 65,
-      "losses": 25,
-      "flat": 0,
-      "uniquePublishingDates": 24,
-      "status": "descriptive_only",
-      "winRatePct": 72.22,
-      "wilson95Pct": [
-        62.2,
-        80.42
-      ]
-    },
-    {
-      "asset": "白銀",
-      "horizon": "5D",
-      "n": 83,
-      "wins": 54,
+      "n": 93,
+      "wins": 64,
       "losses": 29,
       "flat": 0,
-      "uniquePublishingDates": 21,
+      "uniquePublishingDates": 22,
       "status": "descriptive_only",
-      "winRatePct": 65.06,
+      "winRatePct": 68.82,
       "wilson95Pct": [
-        54.34,
-        74.44
+        58.81,
+        77.33
+      ]
+    },
+    {
+      "asset": "黃金",
+      "horizon": "20D",
+      "n": 0,
+      "wins": 0,
+      "losses": 0,
+      "flat": 0,
+      "uniquePublishingDates": 0,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "asset": "白銀",
+      "horizon": "1D",
+      "n": 110,
+      "wins": 66,
+      "losses": 44,
+      "flat": 0,
+      "uniquePublishingDates": 27,
+      "status": "descriptive_only",
+      "winRatePct": 60.0,
+      "wilson95Pct": [
+        50.66,
+        68.67
+      ]
+    },
+    {
+      "asset": "白銀",
+      "horizon": "5D",
+      "n": 85,
+      "wins": 55,
+      "losses": 30,
+      "flat": 0,
+      "uniquePublishingDates": 22,
+      "status": "descriptive_only",
+      "winRatePct": 64.71,
+      "wilson95Pct": [
+        54.11,
+        74.03
       ]
     },
     {
@@ -245,31 +245,31 @@
     {
       "asset": "WTI原油",
       "horizon": "1D",
-      "n": 93,
-      "wins": 45,
-      "losses": 48,
+      "n": 113,
+      "wins": 46,
+      "losses": 67,
       "flat": 0,
-      "uniquePublishingDates": 24,
+      "uniquePublishingDates": 27,
       "status": "descriptive_only",
-      "winRatePct": 48.39,
+      "winRatePct": 40.71,
       "wilson95Pct": [
-        38.5,
-        58.4
+        32.1,
+        49.93
       ]
     },
     {
       "asset": "WTI原油",
       "horizon": "5D",
-      "n": 86,
-      "wins": 52,
+      "n": 88,
+      "wins": 54,
       "losses": 34,
       "flat": 0,
-      "uniquePublishingDates": 21,
+      "uniquePublishingDates": 22,
       "status": "descriptive_only",
-      "winRatePct": 60.47,
+      "winRatePct": 61.36,
       "wilson95Pct": [
-        49.9,
-        70.14
+        50.92,
+        70.86
       ]
     },
     {
@@ -287,31 +287,31 @@
     {
       "asset": "美元",
       "horizon": "1D",
-      "n": 104,
-      "wins": 66,
-      "losses": 38,
+      "n": 127,
+      "wins": 87,
+      "losses": 40,
       "flat": 0,
-      "uniquePublishingDates": 24,
+      "uniquePublishingDates": 27,
       "status": "descriptive_only",
-      "winRatePct": 63.46,
+      "winRatePct": 68.5,
       "wilson95Pct": [
-        53.88,
-        72.08
+        59.98,
+        75.94
       ]
     },
     {
       "asset": "美元",
       "horizon": "5D",
-      "n": 96,
-      "wins": 87,
-      "losses": 9,
+      "n": 99,
+      "wins": 88,
+      "losses": 11,
       "flat": 0,
-      "uniquePublishingDates": 21,
+      "uniquePublishingDates": 22,
       "status": "descriptive_only",
-      "winRatePct": 90.62,
+      "winRatePct": 88.89,
       "wilson95Pct": [
-        83.13,
-        94.99
+        81.19,
+        93.68
       ]
     },
     {
@@ -332,8 +332,8 @@
       "n": 93,
       "wins": 31,
       "losses": 62,
-      "flat": 0,
-      "uniquePublishingDates": 24,
+      "flat": 21,
+      "uniquePublishingDates": 27,
       "status": "descriptive_only",
       "winRatePct": 33.33,
       "wilson95Pct": [
@@ -344,16 +344,16 @@
     {
       "asset": "美債殖利率",
       "horizon": "5D",
-      "n": 85,
-      "wins": 46,
-      "losses": 39,
+      "n": 88,
+      "wins": 48,
+      "losses": 40,
       "flat": 0,
-      "uniquePublishingDates": 21,
+      "uniquePublishingDates": 22,
       "status": "descriptive_only",
-      "winRatePct": 54.12,
+      "winRatePct": 54.55,
       "wilson95Pct": [
-        43.58,
-        64.3
+        44.17,
+        64.54
       ]
     },
     {
@@ -371,11 +371,11 @@
     {
       "asset": "銅",
       "horizon": "1D",
-      "n": 14,
+      "n": 16,
       "wins": 9,
-      "losses": 5,
+      "losses": 7,
       "flat": 0,
-      "uniquePublishingDates": 5,
+      "uniquePublishingDates": 7,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -421,8 +421,34 @@
     },
     {
       "ruleId": "cpi-cool",
+      "asset": "NASDAQ",
+      "horizon": "5D",
+      "n": 1,
+      "wins": 0,
+      "losses": 1,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "cpi-cool",
       "asset": "白銀",
       "horizon": "1D",
+      "n": 1,
+      "wins": 1,
+      "losses": 0,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "cpi-cool",
+      "asset": "白銀",
+      "horizon": "5D",
       "n": 1,
       "wins": 1,
       "losses": 0,
@@ -447,8 +473,34 @@
     },
     {
       "ruleId": "cpi-cool",
+      "asset": "美債殖利率",
+      "horizon": "5D",
+      "n": 1,
+      "wins": 1,
+      "losses": 0,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "cpi-cool",
       "asset": "美元",
       "horizon": "1D",
+      "n": 1,
+      "wins": 0,
+      "losses": 1,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "cpi-cool",
+      "asset": "美元",
+      "horizon": "5D",
       "n": 1,
       "wins": 0,
       "losses": 1,
@@ -473,8 +525,34 @@
     },
     {
       "ruleId": "cpi-cool",
+      "asset": "美股S&P500",
+      "horizon": "5D",
+      "n": 1,
+      "wins": 0,
+      "losses": 1,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "cpi-cool",
       "asset": "黃金",
       "horizon": "1D",
+      "n": 1,
+      "wins": 1,
+      "losses": 0,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "cpi-cool",
+      "asset": "黃金",
+      "horizon": "5D",
       "n": 1,
       "wins": 1,
       "losses": 0,
@@ -553,11 +631,11 @@
       "ruleId": "cpi-hot",
       "asset": "台股",
       "horizon": "5D",
-      "n": 8,
-      "wins": 6,
+      "n": 9,
+      "wins": 7,
       "losses": 2,
       "flat": 0,
-      "uniquePublishingDates": 5,
+      "uniquePublishingDates": 6,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -881,8 +959,8 @@
       "n": 2,
       "wins": 0,
       "losses": 2,
-      "flat": 0,
-      "uniquePublishingDates": 2,
+      "flat": 1,
+      "uniquePublishingDates": 3,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -891,11 +969,11 @@
       "ruleId": "hike-bets-cool",
       "asset": "美債殖利率",
       "horizon": "5D",
-      "n": 1,
-      "wins": 0,
+      "n": 2,
+      "wins": 1,
       "losses": 1,
       "flat": 0,
-      "uniquePublishingDates": 1,
+      "uniquePublishingDates": 2,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -904,6 +982,19 @@
       "ruleId": "hike-bets-cool",
       "asset": "美元",
       "horizon": "1D",
+      "n": 3,
+      "wins": 0,
+      "losses": 3,
+      "flat": 0,
+      "uniquePublishingDates": 3,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "hike-bets-cool",
+      "asset": "美元",
+      "horizon": "5D",
       "n": 2,
       "wins": 0,
       "losses": 2,
@@ -914,19 +1005,6 @@
       "wilson95Pct": null
     },
     {
-      "ruleId": "hike-bets-cool",
-      "asset": "美元",
-      "horizon": "5D",
-      "n": 1,
-      "wins": 0,
-      "losses": 1,
-      "flat": 0,
-      "uniquePublishingDates": 1,
-      "status": "insufficient_independent_dates_or_n",
-      "winRatePct": null,
-      "wilson95Pct": null
-    },
-    {
       "ruleId": "oil-cut",
       "asset": "NASDAQ",
       "horizon": "1D",
@@ -1045,6 +1123,19 @@
     },
     {
       "ruleId": "oil-up",
+      "asset": "NASDAQ",
+      "horizon": "5D",
+      "n": 1,
+      "wins": 0,
+      "losses": 1,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "oil-up",
       "asset": "WTI原油",
       "horizon": "1D",
       "n": 1,
@@ -1058,8 +1149,34 @@
     },
     {
       "ruleId": "oil-up",
+      "asset": "WTI原油",
+      "horizon": "5D",
+      "n": 1,
+      "wins": 1,
+      "losses": 0,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "oil-up",
       "asset": "美股S&P500",
       "horizon": "1D",
+      "n": 1,
+      "wins": 0,
+      "losses": 1,
+      "flat": 0,
+      "uniquePublishingDates": 1,
+      "status": "insufficient_independent_dates_or_n",
+      "winRatePct": null,
+      "wilson95Pct": null
+    },
+    {
+      "ruleId": "oil-up",
+      "asset": "美股S&P500",
+      "horizon": "5D",
       "n": 1,
       "wins": 0,
       "losses": 1,
@@ -1073,11 +1190,11 @@
       "ruleId": "rate-dove",
       "asset": "NASDAQ",
       "horizon": "1D",
-      "n": 3,
-      "wins": 0,
+      "n": 4,
+      "wins": 1,
       "losses": 3,
       "flat": 0,
-      "uniquePublishingDates": 3,
+      "uniquePublishingDates": 4,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1099,11 +1216,11 @@
       "ruleId": "rate-dove",
       "asset": "WTI原油",
       "horizon": "1D",
-      "n": 4,
-      "wins": 3,
+      "n": 5,
+      "wins": 4,
       "losses": 1,
       "flat": 0,
-      "uniquePublishingDates": 4,
+      "uniquePublishingDates": 5,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1125,11 +1242,11 @@
       "ruleId": "rate-dove",
       "asset": "台股",
       "horizon": "1D",
-      "n": 3,
-      "wins": 2,
+      "n": 4,
+      "wins": 3,
       "losses": 1,
       "flat": 0,
-      "uniquePublishingDates": 3,
+      "uniquePublishingDates": 4,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1151,11 +1268,11 @@
       "ruleId": "rate-dove",
       "asset": "白銀",
       "horizon": "1D",
-      "n": 3,
-      "wins": 1,
+      "n": 4,
+      "wins": 2,
       "losses": 2,
       "flat": 0,
-      "uniquePublishingDates": 3,
+      "uniquePublishingDates": 4,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1180,8 +1297,8 @@
       "n": 3,
       "wins": 3,
       "losses": 0,
-      "flat": 0,
-      "uniquePublishingDates": 3,
+      "flat": 1,
+      "uniquePublishingDates": 4,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1203,11 +1320,11 @@
       "ruleId": "rate-dove",
       "asset": "美元",
       "horizon": "1D",
-      "n": 3,
+      "n": 4,
       "wins": 3,
-      "losses": 0,
+      "losses": 1,
       "flat": 0,
-      "uniquePublishingDates": 3,
+      "uniquePublishingDates": 4,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1229,11 +1346,11 @@
       "ruleId": "rate-dove",
       "asset": "美股S&P500",
       "horizon": "1D",
-      "n": 3,
-      "wins": 0,
+      "n": 4,
+      "wins": 1,
       "losses": 3,
       "flat": 0,
-      "uniquePublishingDates": 3,
+      "uniquePublishingDates": 4,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1255,11 +1372,11 @@
       "ruleId": "rate-dove",
       "asset": "黃金",
       "horizon": "1D",
-      "n": 3,
-      "wins": 1,
+      "n": 4,
+      "wins": 2,
       "losses": 2,
       "flat": 0,
-      "uniquePublishingDates": 3,
+      "uniquePublishingDates": 4,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1281,128 +1398,128 @@
       "ruleId": "rate-hawk",
       "asset": "NASDAQ",
       "horizon": "1D",
-      "n": 79,
+      "n": 98,
       "wins": 49,
-      "losses": 30,
+      "losses": 49,
       "flat": 0,
-      "uniquePublishingDates": 23,
+      "uniquePublishingDates": 26,
       "status": "descriptive_only",
-      "winRatePct": 62.03,
+      "winRatePct": 50.0,
       "wilson95Pct": [
-        51.0,
-        71.93
+        40.29,
+        59.71
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "NASDAQ",
       "horizon": "5D",
-      "n": 73,
-      "wins": 43,
+      "n": 74,
+      "wins": 44,
       "losses": 30,
       "flat": 0,
-      "uniquePublishingDates": 20,
+      "uniquePublishingDates": 21,
       "status": "descriptive_only",
-      "winRatePct": 58.9,
+      "winRatePct": 59.46,
       "wilson95Pct": [
-        47.45,
-        69.47
+        48.08,
+        69.91
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "WTI原油",
       "horizon": "1D",
-      "n": 79,
+      "n": 98,
       "wins": 36,
-      "losses": 43,
+      "losses": 62,
       "flat": 0,
-      "uniquePublishingDates": 23,
+      "uniquePublishingDates": 26,
       "status": "descriptive_only",
-      "winRatePct": 45.57,
+      "winRatePct": 36.73,
       "wilson95Pct": [
-        35.05,
-        56.5
+        27.86,
+        46.61
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "WTI原油",
       "horizon": "5D",
-      "n": 73,
-      "wins": 46,
+      "n": 74,
+      "wins": 47,
       "losses": 27,
       "flat": 0,
-      "uniquePublishingDates": 20,
+      "uniquePublishingDates": 21,
       "status": "descriptive_only",
-      "winRatePct": 63.01,
+      "winRatePct": 63.51,
       "wilson95Pct": [
-        51.55,
-        73.18
+        52.13,
+        73.56
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "台股",
       "horizon": "1D",
-      "n": 91,
+      "n": 106,
       "wins": 40,
-      "losses": 51,
+      "losses": 66,
       "flat": 0,
-      "uniquePublishingDates": 23,
+      "uniquePublishingDates": 26,
       "status": "descriptive_only",
-      "winRatePct": 43.96,
+      "winRatePct": 37.74,
       "wilson95Pct": [
-        34.21,
-        54.19
+        29.09,
+        47.24
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "台股",
       "horizon": "5D",
-      "n": 79,
-      "wins": 40,
+      "n": 83,
+      "wins": 44,
       "losses": 39,
       "flat": 0,
-      "uniquePublishingDates": 20,
+      "uniquePublishingDates": 21,
       "status": "descriptive_only",
-      "winRatePct": 50.63,
+      "winRatePct": 53.01,
       "wilson95Pct": [
-        39.84,
-        61.37
+        42.38,
+        63.38
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "白銀",
       "horizon": "1D",
-      "n": 79,
+      "n": 98,
       "wins": 60,
-      "losses": 19,
+      "losses": 38,
       "flat": 0,
-      "uniquePublishingDates": 23,
+      "uniquePublishingDates": 26,
       "status": "descriptive_only",
-      "winRatePct": 75.95,
+      "winRatePct": 61.22,
       "wilson95Pct": [
-        65.46,
-        84.03
+        51.33,
+        70.27
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "白銀",
       "horizon": "5D",
-      "n": 73,
+      "n": 74,
       "wins": 47,
-      "losses": 26,
+      "losses": 27,
       "flat": 0,
-      "uniquePublishingDates": 20,
+      "uniquePublishingDates": 21,
       "status": "descriptive_only",
-      "winRatePct": 64.38,
+      "winRatePct": 63.51,
       "wilson95Pct": [
-        52.93,
-        74.4
+        52.13,
+        73.56
       ]
     },
     {
@@ -1412,8 +1529,8 @@
       "n": 79,
       "wins": 27,
       "losses": 52,
-      "flat": 0,
-      "uniquePublishingDates": 23,
+      "flat": 19,
+      "uniquePublishingDates": 26,
       "status": "descriptive_only",
       "winRatePct": 34.18,
       "wilson95Pct": [
@@ -1425,120 +1542,123 @@
       "ruleId": "rate-hawk",
       "asset": "美債殖利率",
       "horizon": "5D",
-      "n": 73,
+      "n": 74,
       "wins": 43,
-      "losses": 30,
-      "flat": 0,
-      "uniquePublishingDates": 20,
-      "status": "descriptive_only",
-      "winRatePct": 58.9,
-      "wilson95Pct": [
-        47.45,
-        69.47
-      ]
-    },
-    {
-      "ruleId": "rate-hawk",
-      "asset": "美元",
-      "horizon": "1D",
-      "n": 78,
-      "wins": 47,
       "losses": 31,
       "flat": 0,
-      "uniquePublishingDates": 23,
+      "uniquePublishingDates": 21,
       "status": "descriptive_only",
-      "winRatePct": 60.26,
+      "winRatePct": 58.11,
       "wilson95Pct": [
-        49.16,
-        70.39
+        46.74,
+        68.68
+      ]
+    },
+    {
+      "ruleId": "rate-hawk",
+      "asset": "美元",
+      "horizon": "1D",
+      "n": 97,
+      "wins": 66,
+      "losses": 31,
+      "flat": 0,
+      "uniquePublishingDates": 26,
+      "status": "descriptive_only",
+      "winRatePct": 68.04,
+      "wilson95Pct": [
+        58.23,
+        76.48
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "美元",
       "horizon": "5D",
-      "n": 72,
-      "wins": 67,
+      "n": 73,
+      "wins": 68,
       "losses": 5,
       "flat": 0,
-      "uniquePublishingDates": 20,
+      "uniquePublishingDates": 21,
       "status": "descriptive_only",
-      "winRatePct": 93.06,
+      "winRatePct": 93.15,
       "wilson95Pct": [
-        84.75,
-        97.0
+        84.95,
+        97.04
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "美股S&P500",
       "horizon": "1D",
-      "n": 79,
+      "n": 98,
       "wins": 52,
-      "losses": 27,
+      "losses": 46,
       "flat": 0,
-      "uniquePublishingDates": 23,
+      "uniquePublishingDates": 26,
       "status": "descriptive_only",
-      "winRatePct": 65.82,
+      "winRatePct": 53.06,
       "wilson95Pct": [
-        54.85,
-        75.33
+        43.25,
+        62.64
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "美股S&P500",
       "horizon": "5D",
-      "n": 73,
-      "wins": 52,
+      "n": 74,
+      "wins": 53,
       "losses": 21,
       "flat": 0,
-      "uniquePublishingDates": 20,
+      "uniquePublishingDates": 21,
       "status": "descriptive_only",
-      "winRatePct": 71.23,
+      "winRatePct": 71.62,
       "wilson95Pct": [
-        59.99,
-        80.35
+        60.48,
+        80.63
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "黃金",
       "horizon": "1D",
-      "n": 73,
+      "n": 91,
       "wins": 39,
-      "losses": 34,
+      "losses": 52,
       "flat": 0,
-      "uniquePublishingDates": 22,
+      "uniquePublishingDates": 25,
       "status": "descriptive_only",
-      "winRatePct": 53.42,
+      "winRatePct": 42.86,
       "wilson95Pct": [
-        42.1,
-        64.41
+        33.18,
+        53.11
       ]
     },
     {
       "ruleId": "rate-hawk",
       "asset": "黃金",
       "horizon": "5D",
-      "n": 67,
+      "n": 68,
       "wins": 43,
-      "losses": 24,
+      "losses": 25,
       "flat": 0,
-      "uniquePublishingDates": 19,
-      "status": "insufficient_independent_dates_or_n",
-      "winRatePct": null,
-      "wilson95Pct": null
+      "uniquePublishingDates": 20,
+      "status": "descriptive_only",
+      "winRatePct": 63.24,
+      "wilson95Pct": [
+        51.36,
+        73.7
+      ]
     },
     {
       "ruleId": "trade-tight",
       "asset": "NASDAQ",
       "horizon": "1D",
-      "n": 13,
+      "n": 15,
       "wins": 1,
-      "losses": 12,
+      "losses": 14,
       "flat": 0,
-      "uniquePublishingDates": 5,
+      "uniquePublishingDates": 7,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1560,11 +1680,11 @@
       "ruleId": "trade-tight",
       "asset": "台股",
       "horizon": "1D",
-      "n": 7,
+      "n": 8,
       "wins": 0,
-      "losses": 7,
+      "losses": 8,
       "flat": 0,
-      "uniquePublishingDates": 4,
+      "uniquePublishingDates": 5,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1586,11 +1706,11 @@
       "ruleId": "trade-tight",
       "asset": "美元",
       "horizon": "1D",
-      "n": 13,
-      "wins": 12,
+      "n": 15,
+      "wins": 14,
       "losses": 1,
       "flat": 0,
-      "uniquePublishingDates": 5,
+      "uniquePublishingDates": 7,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1612,11 +1732,11 @@
       "ruleId": "trade-tight",
       "asset": "美股S&P500",
       "horizon": "1D",
-      "n": 13,
+      "n": 15,
       "wins": 1,
-      "losses": 12,
+      "losses": 14,
       "flat": 0,
-      "uniquePublishingDates": 5,
+      "uniquePublishingDates": 7,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1638,11 +1758,11 @@
       "ruleId": "trade-tight",
       "asset": "銅",
       "horizon": "1D",
-      "n": 13,
+      "n": 15,
       "wins": 9,
-      "losses": 4,
+      "losses": 6,
       "flat": 0,
-      "uniquePublishingDates": 5,
+      "uniquePublishingDates": 7,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1664,11 +1784,11 @@
       "ruleId": "trade-tight",
       "asset": "黃金",
       "horizon": "1D",
-      "n": 13,
-      "wins": 11,
+      "n": 15,
+      "wins": 13,
       "losses": 2,
       "flat": 0,
-      "uniquePublishingDates": 5,
+      "uniquePublishingDates": 7,
       "status": "insufficient_independent_dates_or_n",
       "winRatePct": null,
       "wilson95Pct": null
@@ -1898,30 +2018,30 @@
   "allAssetCrossCount": [
     {
       "horizon": "1D",
-      "n": 818,
-      "wins": 429,
-      "losses": 389,
-      "flat": 0,
-      "uniquePublishingDates": 24,
+      "n": 965,
+      "wins": 458,
+      "losses": 507,
+      "flat": 21,
+      "uniquePublishingDates": 27,
       "status": "descriptive_only",
-      "winRatePct": 52.44,
+      "winRatePct": 47.46,
       "wilson95Pct": [
-        49.02,
-        55.85
+        44.33,
+        50.62
       ]
     },
     {
       "horizon": "5D",
-      "n": 753,
-      "wins": 476,
-      "losses": 277,
+      "n": 775,
+      "wins": 489,
+      "losses": 286,
       "flat": 0,
-      "uniquePublishingDates": 21,
+      "uniquePublishingDates": 22,
       "status": "descriptive_only",
-      "winRatePct": 63.21,
+      "winRatePct": 63.1,
       "wilson95Pct": [
-        59.71,
-        66.58
+        59.64,
+        66.42
       ]
     },
     {
