@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-11T14:58:41.448677Z",
+  "generatedAt": "2026-12-11T16:18:50.558162Z",
   "sources": {
     "PTT": {
       "status": "ok",
@@ -8,8 +8,8 @@
       "url": "https://www.ptt.cc/atom/stock.xml",
       "freshCount": 18,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 3,
-      "pushLabelsFound": 6
+      "boardFreshCount": 6,
+      "pushLabelsFound": 7
     },
     "Bluesky": {
       "status": "ok",
@@ -47,21 +47,21 @@
     }
   },
   "social": {
-    "sample": 20,
+    "sample": 18,
     "bull": 1,
     "bear": 6,
-    "neutral": 13,
+    "neutral": 11,
     "directional": 7,
     "status": "已有樣本｜偏空討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
     "rawSample": 80,
-    "investmentDiscussion": 20,
-    "originalDiscussion": 20,
-    "repostedNews": 46,
-    "unrelated": 14,
+    "investmentDiscussion": 18,
+    "originalDiscussion": 18,
+    "repostedNews": 47,
+    "unrelated": 15,
     "platformCounts": {
       "PTT": 1,
-      "Bluesky": 19,
+      "Bluesky": 17,
       "Threads": 0,
       "Instagram": 0
     }
@@ -82,6 +82,42 @@
   },
   "items": [
     {
+      "platform": "PTT",
+      "title": "[新聞] 黃仁勳案 美新國會要續追",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797005831.A.936.html",
+      "publishedAt": "2026-12-11T16:17:11Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[標的] 日友8341 慢多",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797002811.A.C3C.html",
+      "publishedAt": "2026-12-11T15:26:51Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 3,
+      "pushLabel": "3",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 主動ETF/外資共同買賣超排行 (12/11)",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797002015.A.83D.html",
+      "publishedAt": "2026-12-11T15:13:35Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
       "platform": "Bluesky",
       "title": "台灣焦點：台股本週跌10.13%　上市公司市值減少13.56兆元 看點： 1. 台股單日下跌5.31%：加權指數收36814.39點，下跌2065.73點，成交值5761.73億元。時間為一般交易收盤時間。 2. 金管會說明穩定措施執行情形：中央社更新報導，金管會公布11月23日至12月10日借券與融券賣出占比下降等",
       "url": "https://bsky.app/profile/surltw.bsky.social/post/3n4fmk4oz3g2i",
@@ -90,7 +126,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "台灣焦點：台股本週跌10.13%　上市公司市值減少13.56兆元",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -113,8 +158,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 34,
-      "pushLabel": "34",
+      "pushScore": 41,
+      "pushLabel": "41",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -137,7 +182,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "台股今天終場下跌2065.73點，失守37000點關卡",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -159,7 +213,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "台灣證券交易所統計，台股今天收盤為36814.39點",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -170,7 +233,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "台股今天下跌2065.73點，創史上第6大跌點",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -280,7 +352,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "AI融資疑慮、Fed升息隱憂 台股收盤跌2065點史上第6大",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -324,7 +405,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "美國科技股重挫，加上美國通膨居高不下",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -335,7 +425,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "受到11月台股走勢劇烈震盪、量縮價跌影響",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -1033,66 +1132,15 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "Bluesky",
-      "title": "过去 30 分钟的话题 🧭: 1. 市長的用途跟花瓶一樣喔 🆕 2. 节奏真的好爽 🆕 3. 已经脑了一整个手书 🆕 4. 此蜗牛就是这个漫画的蜗牛 🆕 5. 圣诞假期间蜗牛将寄养在我家 🆕 6. 罗豆是什么 🆕 7. 今天清點庫存換 🆕 8. 部位目前占台股資產的三成 🆕 9. 這裡怎玩 🆕 10. 有台灣人 🆕",
-      "url": "https://bsky.app/profile/trending-zh.bsky.social/post/3n4eiyesfil2c",
-      "publishedAt": "2026-12-11T04:00:47.416000Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "非投資內容",
-        "stance": "中立／難判",
-        "emotion": "中性／難判",
-        "confidence": "高",
-        "evidence": "部位目前占台股資產的三成",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "Bluesky",
-      "title": "今天清點庫存換0050，0050部位目前占台股資產的三成！！",
-      "url": "https://bsky.app/profile/purebox.bsky.social/post/3n4eisun3uc22",
-      "publishedAt": "2026-12-11T03:57:42.746000Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "投資意見",
-        "stance": "偏多",
-        "emotion": "理性分析",
-        "confidence": "高",
-        "evidence": "今天清點庫存換0050，0050部位目前占台股資產的三成！！",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 揚博2493  11月營收",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796961454.A.9F6.html",
-      "publishedAt": "2026-12-11T03:57:34Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "2026年12月11日台指期盤後實況 #台指期夜盤  #盤後實況   #BossaNova  #錢錢暴走實驗室",
-      "url": "https://www.youtube.com/watch?v=Viz7qPa34S4",
-      "publishedAt": "2026-12-11T14:53:44Z",
-      "sourceName": "錢錢暴走實驗室",
+      "title": "台股震盪尋底 量價判斷進退策略？ ？ @57money57  #財富達給厚 #shorts",
+      "url": "https://www.youtube.com/watch?v=nsyeC0gz5lU",
+      "publishedAt": "2026-12-11T16:02:48Z",
+      "sourceName": "東森財經台-財富達給厚",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1440,9 +1488,31 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 34,
-      "pushLabel": "34",
+      "pushScore": 41,
+      "pushLabel": "41",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 黃仁勳案 美新國會要續追",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797005831.A.936.html",
+      "publishedAt": "2026-12-11T16:17:11Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 主動ETF/外資共同買賣超排行 (12/11)",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797002015.A.83D.html",
+      "publishedAt": "2026-12-11T15:13:35Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -1784,17 +1854,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 揚博2493  11月營收",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796961454.A.9F6.html",
-      "publishedAt": "2026-12-11T03:57:34Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1807,22 +1866,22 @@
     "個股熱度只統計有投資語境且非新聞轉貼的 G Top20 標題，不更改 G 排名或 TITAN 風控。"
   ],
   "semantic": {
-    "status": "partial",
+    "status": "verified",
     "model": "gemini-3.5-flash-lite",
-    "inferenceCalls": 0,
-    "cachedClassifications": 13,
-    "newlyClassified": 0,
-    "unclassified": 7,
-    "updatedAt": "2026-12-11T14:58:45.158Z",
-    "error": "Gemini HTTP 503",
+    "inferenceCalls": 1,
+    "cachedClassifications": 11,
+    "newlyClassified": 7,
+    "unclassified": 0,
+    "updatedAt": "2026-12-11T16:18:54.790Z",
+    "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 20,
-    "classifiedCount": 13,
-    "investmentCount": 3,
-    "bullish": 2,
+    "candidateCount": 18,
+    "classifiedCount": 18,
+    "investmentCount": 2,
+    "bullish": 1,
     "bearish": 0,
     "neutral": 1,
-    "originalRuleCount": 20,
+    "originalRuleCount": 18,
     "noTrade": true
   }
 }
