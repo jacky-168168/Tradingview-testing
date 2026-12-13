@@ -1,0 +1,584 @@
+{
+  "version": "TDCC_WHALE_400_QUADRANTS_V1",
+  "updatedAt": "2026-12-13T14:56:18.220936+00:00",
+  "date": "2026-12-11",
+  "priorDate": "2026-12-04",
+  "twoWeeksBefore": "2026-11-27",
+  "title": "大戶換手四象限週報",
+  "thresholdPP": 1.0,
+  "minBigHolderShares": 400001,
+  "definitions": {
+    "bigHolder": "集保持股分級12～15（400,001股以上）的股數／分級17合計股數，計算持股比率",
+    "change": "上週與本週持股比率差，以百分點（pp）表示；不是大戶淨買進張數",
+    "continuedBuy": "兩段變動均達+1.00pp",
+    "turnaround": "前段≤−1.00pp、本段≥+1.00pp",
+    "exit": "前段≥+1.00pp、本段≤−1.00pp",
+    "continuedSell": "兩段變動均≤−1.00pp",
+    "price": "本週收盤漲跌＝本期相對前一期調整後收盤價的百分比（Yahoo Finance），不可取得留空",
+    "screen": "當前上市/上櫃四碼普通股（不含存託憑證及官方上市/櫃日期未滿30日的新掛牌股票），兩段絕對變動都達1pp；排除集保合計股數週變化超過3%者",
+    "differenceFromImage": "原圖額外入榜規則未揭露；此處顯示完整符合公開條件的集合，不宣稱與原圖數量相同"
+  },
+  "source": {
+    "official": "https://www.tdcc.com.tw/portal/zh/smWeb/qryStock",
+    "openData": "https://opendata.tdcc.com.tw/getOD.ashx?id=1-5",
+    "historicalArchive": "https://github.com/wirelessr/tdcc-opendata-archive",
+    "snapshotUrls": [
+      "https://raw.githubusercontent.com/wirelessr/tdcc-opendata-archive/main/snapshots/2026/2026-11-27.csv",
+      "https://raw.githubusercontent.com/wirelessr/tdcc-opendata-archive/main/snapshots/2026/2026-12-04.csv",
+      "https://raw.githubusercontent.com/wirelessr/tdcc-opendata-archive/main/snapshots/2026/2026-12-11.csv"
+    ]
+  },
+  "coverage": {
+    "referenceWeeks": 3,
+    "validTDCCStocks": [
+      4137,
+      4145,
+      4155
+    ],
+    "sharedThreeWeeks": 4130,
+    "universe": 1992,
+    "excludedReasons": {
+      "no_current_listed_otc_universe": 2138,
+      "below_one_pp_change": 1936,
+      "large_tdcc_depository_change": 8,
+      "recent_initial_listing_under_30_days": 3,
+      "depositary_receipt": 4
+    },
+    "price": {
+      "attempted": 41,
+      "paired": 41,
+      "errors": 0
+    }
+  },
+  "quadrants": {
+    "續買": {
+      "count": 5,
+      "priceCount": 5,
+      "avgPriceReturnPct": 2.83,
+      "medianPriceReturnPct": 2.21,
+      "upCount": 3,
+      "rows": [
+        {
+          "code": "6245",
+          "name": "立端",
+          "market": "上櫃",
+          "previousPP": 1.07,
+          "currentPP": 4.59,
+          "bigHolderRatio": 55.126,
+          "priceReturnPct": 14.48,
+          "startConcentration": 49.46,
+          "middleConcentration": 50.532,
+          "endConcentration": 55.126
+        },
+        {
+          "code": "4576",
+          "name": "大銀微系統",
+          "market": "上市",
+          "previousPP": 1.66,
+          "currentPP": 3.51,
+          "bigHolderRatio": 71.722,
+          "priceReturnPct": -2.74,
+          "startConcentration": 66.553,
+          "middleConcentration": 68.213,
+          "endConcentration": 71.722
+        },
+        {
+          "code": "6690",
+          "name": "安碁資訊",
+          "market": "上櫃",
+          "previousPP": 1.5,
+          "currentPP": 2.81,
+          "bigHolderRatio": 63.563,
+          "priceReturnPct": 6.24,
+          "startConcentration": 59.247,
+          "middleConcentration": 60.751,
+          "endConcentration": 63.563
+        },
+        {
+          "code": "6150",
+          "name": "撼訊",
+          "market": "上櫃",
+          "previousPP": 4.36,
+          "currentPP": 1.91,
+          "bigHolderRatio": 27.842,
+          "priceReturnPct": 2.21,
+          "startConcentration": 21.573,
+          "middleConcentration": 25.936,
+          "endConcentration": 27.842
+        },
+        {
+          "code": "6405",
+          "name": "悅城",
+          "market": "上市",
+          "previousPP": 2.13,
+          "currentPP": 1.42,
+          "bigHolderRatio": 51.903,
+          "priceReturnPct": -6.03,
+          "startConcentration": 48.355,
+          "middleConcentration": 50.483,
+          "endConcentration": 51.903
+        }
+      ]
+    },
+    "回頭車": {
+      "count": 3,
+      "priceCount": 3,
+      "avgPriceReturnPct": -3.04,
+      "medianPriceReturnPct": -7.23,
+      "upCount": 1,
+      "rows": [
+        {
+          "code": "3441",
+          "name": "聯一光電",
+          "market": "上櫃",
+          "previousPP": -1.13,
+          "currentPP": 2.06,
+          "bigHolderRatio": 18.583,
+          "priceReturnPct": -17.65,
+          "startConcentration": 17.649,
+          "middleConcentration": 16.522,
+          "endConcentration": 18.583
+        },
+        {
+          "code": "2726",
+          "name": "雅茗-KY",
+          "market": "上櫃",
+          "previousPP": -1.71,
+          "currentPP": 1.27,
+          "bigHolderRatio": 66.632,
+          "priceReturnPct": -7.23,
+          "startConcentration": 67.075,
+          "middleConcentration": 65.364,
+          "endConcentration": 66.632
+        },
+        {
+          "code": "4556",
+          "name": "旭然",
+          "market": "上櫃",
+          "previousPP": -1.13,
+          "currentPP": 1.19,
+          "bigHolderRatio": 77.168,
+          "priceReturnPct": 15.76,
+          "startConcentration": 77.1,
+          "middleConcentration": 75.974,
+          "endConcentration": 77.168
+        }
+      ]
+    },
+    "下車": {
+      "count": 24,
+      "priceCount": 24,
+      "avgPriceReturnPct": -11.3,
+      "medianPriceReturnPct": -12.18,
+      "upCount": 2,
+      "rows": [
+        {
+          "code": "6148",
+          "name": "驊宏資",
+          "market": "上櫃",
+          "previousPP": 5.64,
+          "currentPP": -9.55,
+          "bigHolderRatio": 37.387,
+          "priceReturnPct": -20.75,
+          "startConcentration": 41.291,
+          "middleConcentration": 46.935,
+          "endConcentration": 37.387
+        },
+        {
+          "code": "2468",
+          "name": "華經",
+          "market": "上市",
+          "previousPP": 7.03,
+          "currentPP": -8.68,
+          "bigHolderRatio": 53.316,
+          "priceReturnPct": -6.11,
+          "startConcentration": 54.963,
+          "middleConcentration": 61.997,
+          "endConcentration": 53.316
+        },
+        {
+          "code": "2355",
+          "name": "敬鵬",
+          "market": "上市",
+          "previousPP": 7.92,
+          "currentPP": -7.25,
+          "bigHolderRatio": 52.472,
+          "priceReturnPct": -18.34,
+          "startConcentration": 51.809,
+          "middleConcentration": 59.727,
+          "endConcentration": 52.472
+        },
+        {
+          "code": "2471",
+          "name": "資通",
+          "market": "上市",
+          "previousPP": 3.4,
+          "currentPP": -6.64,
+          "bigHolderRatio": 24.265,
+          "priceReturnPct": -13.14,
+          "startConcentration": 27.505,
+          "middleConcentration": 30.906,
+          "endConcentration": 24.265
+        },
+        {
+          "code": "1815",
+          "name": "富喬",
+          "market": "上櫃",
+          "previousPP": 3.88,
+          "currentPP": -6.41,
+          "bigHolderRatio": 45.778,
+          "priceReturnPct": -17.13,
+          "startConcentration": 48.305,
+          "middleConcentration": 52.189,
+          "endConcentration": 45.778
+        },
+        {
+          "code": "6697",
+          "name": "東捷資訊",
+          "market": "上櫃",
+          "previousPP": 1.01,
+          "currentPP": -4.23,
+          "bigHolderRatio": 63.706,
+          "priceReturnPct": -22.89,
+          "startConcentration": 66.927,
+          "middleConcentration": 67.937,
+          "endConcentration": 63.706
+        },
+        {
+          "code": "7765",
+          "name": "中華資安",
+          "market": "上市",
+          "previousPP": 2.54,
+          "currentPP": -3.74,
+          "bigHolderRatio": 59.309,
+          "priceReturnPct": 2.59,
+          "startConcentration": 60.512,
+          "middleConcentration": 63.053,
+          "endConcentration": 59.309
+        },
+        {
+          "code": "4749",
+          "name": "新應材",
+          "market": "上櫃",
+          "previousPP": 1.34,
+          "currentPP": -2.69,
+          "bigHolderRatio": 32.633,
+          "priceReturnPct": -14.01,
+          "startConcentration": 33.98,
+          "middleConcentration": 35.32,
+          "endConcentration": 32.633
+        },
+        {
+          "code": "3661",
+          "name": "世芯-KY",
+          "market": "上市",
+          "previousPP": 1.67,
+          "currentPP": -2.36,
+          "bigHolderRatio": 30.143,
+          "priceReturnPct": -10.78,
+          "startConcentration": 30.835,
+          "middleConcentration": 32.501,
+          "endConcentration": 30.143
+        },
+        {
+          "code": "3141",
+          "name": "晶宏",
+          "market": "上櫃",
+          "previousPP": 1.32,
+          "currentPP": -2.32,
+          "bigHolderRatio": 25.1,
+          "priceReturnPct": -5.02,
+          "startConcentration": 26.098,
+          "middleConcentration": 27.421,
+          "endConcentration": 25.1
+        },
+        {
+          "code": "6834",
+          "name": "天二科技",
+          "market": "上市",
+          "previousPP": 1.71,
+          "currentPP": -2.25,
+          "bigHolderRatio": 58.336,
+          "priceReturnPct": -11.9,
+          "startConcentration": 58.883,
+          "middleConcentration": 60.588,
+          "endConcentration": 58.336
+        },
+        {
+          "code": "6190",
+          "name": "萬泰科",
+          "market": "上櫃",
+          "previousPP": 4.36,
+          "currentPP": -1.96,
+          "bigHolderRatio": 38.668,
+          "priceReturnPct": -18.21,
+          "startConcentration": 36.273,
+          "middleConcentration": 40.633,
+          "endConcentration": 38.668
+        },
+        {
+          "code": "6218",
+          "name": "豪勉",
+          "market": "上櫃",
+          "previousPP": 1.09,
+          "currentPP": -1.85,
+          "bigHolderRatio": 47.779,
+          "priceReturnPct": -15.76,
+          "startConcentration": 48.535,
+          "middleConcentration": 49.63,
+          "endConcentration": 47.779
+        },
+        {
+          "code": "6199",
+          "name": "天品",
+          "market": "上櫃",
+          "previousPP": 1.02,
+          "currentPP": -1.78,
+          "bigHolderRatio": 86.435,
+          "priceReturnPct": 4.27,
+          "startConcentration": 87.196,
+          "middleConcentration": 88.215,
+          "endConcentration": 86.435
+        },
+        {
+          "code": "6443",
+          "name": "元晶",
+          "market": "上市",
+          "previousPP": 2.37,
+          "currentPP": -1.75,
+          "bigHolderRatio": 13.68,
+          "priceReturnPct": -15.74,
+          "startConcentration": 13.066,
+          "middleConcentration": 15.434,
+          "endConcentration": 13.68
+        },
+        {
+          "code": "2413",
+          "name": "環科",
+          "market": "上市",
+          "previousPP": 2.86,
+          "currentPP": -1.39,
+          "bigHolderRatio": 57.153,
+          "priceReturnPct": -9.79,
+          "startConcentration": 55.68,
+          "middleConcentration": 58.54,
+          "endConcentration": 57.153
+        },
+        {
+          "code": "4977",
+          "name": "眾達-KY",
+          "market": "上市",
+          "previousPP": 1.94,
+          "currentPP": -1.29,
+          "bigHolderRatio": 20.219,
+          "priceReturnPct": -12.09,
+          "startConcentration": 19.562,
+          "middleConcentration": 21.506,
+          "endConcentration": 20.219
+        },
+        {
+          "code": "6588",
+          "name": "東典光電",
+          "market": "上櫃",
+          "previousPP": 1.24,
+          "currentPP": -1.24,
+          "bigHolderRatio": 22.345,
+          "priceReturnPct": -8.18,
+          "startConcentration": 22.345,
+          "middleConcentration": 23.584,
+          "endConcentration": 22.345
+        },
+        {
+          "code": "4927",
+          "name": "泰鼎-KY",
+          "market": "上市",
+          "previousPP": 1.21,
+          "currentPP": -1.24,
+          "bigHolderRatio": 39.348,
+          "priceReturnPct": -20.4,
+          "startConcentration": 39.381,
+          "middleConcentration": 40.593,
+          "endConcentration": 39.348
+        },
+        {
+          "code": "6465",
+          "name": "威潤",
+          "market": "上櫃",
+          "previousPP": 1.24,
+          "currentPP": -1.22,
+          "bigHolderRatio": 62.373,
+          "priceReturnPct": -0.51,
+          "startConcentration": 62.357,
+          "middleConcentration": 63.592,
+          "endConcentration": 62.373
+        },
+        {
+          "code": "3563",
+          "name": "牧德",
+          "market": "上市",
+          "previousPP": 2.24,
+          "currentPP": -1.14,
+          "bigHolderRatio": 49.375,
+          "priceReturnPct": -15.9,
+          "startConcentration": 48.276,
+          "middleConcentration": 50.514,
+          "endConcentration": 49.375
+        },
+        {
+          "code": "4533",
+          "name": "協易機",
+          "market": "上櫃",
+          "previousPP": 2.68,
+          "currentPP": -1.12,
+          "bigHolderRatio": 41.422,
+          "priceReturnPct": -6.12,
+          "startConcentration": 39.862,
+          "middleConcentration": 42.539,
+          "endConcentration": 41.422
+        },
+        {
+          "code": "3268",
+          "name": "海德威",
+          "market": "上櫃",
+          "previousPP": 1.64,
+          "currentPP": -1.09,
+          "bigHolderRatio": 36.568,
+          "priceReturnPct": -2.93,
+          "startConcentration": 36.013,
+          "middleConcentration": 37.657,
+          "endConcentration": 36.568
+        },
+        {
+          "code": "4979",
+          "name": "華星光",
+          "market": "上櫃",
+          "previousPP": 1.03,
+          "currentPP": -1.04,
+          "bigHolderRatio": 35.775,
+          "priceReturnPct": -12.26,
+          "startConcentration": 35.79,
+          "middleConcentration": 36.818,
+          "endConcentration": 35.775
+        }
+      ]
+    },
+    "續賣": {
+      "count": 9,
+      "priceCount": 9,
+      "avgPriceReturnPct": -14.37,
+      "medianPriceReturnPct": -11.78,
+      "upCount": 0,
+      "rows": [
+        {
+          "code": "2465",
+          "name": "麗臺",
+          "market": "上市",
+          "previousPP": -1.25,
+          "currentPP": -4.17,
+          "bigHolderRatio": 47.251,
+          "priceReturnPct": -23.68,
+          "startConcentration": 52.663,
+          "middleConcentration": 51.416,
+          "endConcentration": 47.251
+        },
+        {
+          "code": "7767",
+          "name": "仁大資訊",
+          "market": "上櫃",
+          "previousPP": -3.39,
+          "currentPP": -2.66,
+          "bigHolderRatio": 61.097,
+          "priceReturnPct": -8.29,
+          "startConcentration": 67.154,
+          "middleConcentration": 63.762,
+          "endConcentration": 61.097
+        },
+        {
+          "code": "7856",
+          "name": "漢測",
+          "market": "上櫃",
+          "previousPP": -2.81,
+          "currentPP": -2.51,
+          "bigHolderRatio": 57.691,
+          "priceReturnPct": -19.63,
+          "startConcentration": 63.012,
+          "middleConcentration": 60.198,
+          "endConcentration": 57.691
+        },
+        {
+          "code": "6672",
+          "name": "騰輝電子-KY",
+          "market": "上市",
+          "previousPP": -3.86,
+          "currentPP": -1.78,
+          "bigHolderRatio": 32.783,
+          "priceReturnPct": -26.86,
+          "startConcentration": 38.422,
+          "middleConcentration": 34.559,
+          "endConcentration": 32.783
+        },
+        {
+          "code": "3163",
+          "name": "波若威",
+          "market": "上櫃",
+          "previousPP": -1.34,
+          "currentPP": -1.44,
+          "bigHolderRatio": 20.663,
+          "priceReturnPct": -8.66,
+          "startConcentration": 23.436,
+          "middleConcentration": 22.101,
+          "endConcentration": 20.663
+        },
+        {
+          "code": "3081",
+          "name": "聯亞",
+          "market": "上櫃",
+          "previousPP": -1.68,
+          "currentPP": -1.18,
+          "bigHolderRatio": 41.392,
+          "priceReturnPct": -8.68,
+          "startConcentration": 44.249,
+          "middleConcentration": 42.572,
+          "endConcentration": 41.392
+        },
+        {
+          "code": "6290",
+          "name": "良維",
+          "market": "上櫃",
+          "previousPP": -1.08,
+          "currentPP": -1.16,
+          "bigHolderRatio": 34.678,
+          "priceReturnPct": -11.78,
+          "startConcentration": 36.915,
+          "middleConcentration": 35.837,
+          "endConcentration": 34.678
+        },
+        {
+          "code": "3363",
+          "name": "上詮",
+          "market": "上櫃",
+          "previousPP": -2.81,
+          "currentPP": -1.12,
+          "bigHolderRatio": 33.807,
+          "priceReturnPct": -19.64,
+          "startConcentration": 37.736,
+          "middleConcentration": 34.93,
+          "endConcentration": 33.807
+        },
+        {
+          "code": "3040",
+          "name": "遠見",
+          "market": "上市",
+          "previousPP": -1.43,
+          "currentPP": -1.01,
+          "bigHolderRatio": 60.33,
+          "priceReturnPct": -2.07,
+          "startConcentration": 62.77,
+          "middleConcentration": 61.336,
+          "endConcentration": 60.33
+        }
+      ]
+    }
+  },
+  "disclaimer": "TDCC 集保大戶持股級距變化不是主力實際買賣超；持股異動可能受帳戶歸戶、股本與交割等因素影響。非買賣建議，不納入 G 選股或大盤分數。"
+}
