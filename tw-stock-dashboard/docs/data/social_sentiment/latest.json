@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-14T15:00:23.831137Z",
+  "generatedAt": "2026-12-14T15:31:34.422067Z",
   "sources": {
     "PTT": {
       "status": "ok",
@@ -12,12 +12,12 @@
       "pushLabelsFound": 5
     },
     "Bluesky": {
-      "status": "ok",
+      "status": "partial",
       "freshCount": 46,
       "queryHealth": {
         "queriesAttempted": 12,
-        "queriesSucceeded": 12,
-        "queriesFailed": 0,
+        "queriesSucceeded": 11,
+        "queriesFailed": 1,
         "rateLimited": false
       },
       "method": "官方公開 app.bsky.feed.searchPosts",
@@ -90,7 +90,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "📢 台股今天上漲近千點後收斂，終場漲213.78點，收在37028.17點",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -101,7 +110,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "📢 外資上週大砍台股，匯出浪潮帶來貶值壓力，新台幣匯率今天盤中最低貶至33.145元",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -146,8 +164,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 52,
-      "pushLabel": "52",
+      "pushScore": 64,
+      "pushLabel": "64",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -192,7 +210,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "偏空",
+        "emotion": "理性分析",
+        "confidence": "中",
+        "evidence": "台股週一果然無法延續美股上周五的大漲情緒",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -225,7 +252,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "#公視新聞網 20:19 AI景氣現不確定性 亞股下半年呈劇烈波動",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -236,7 +272,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "非投資內容",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "下面一小包，和台股一樣會慢慢漲的🥲",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -269,7 +314,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
+      "method": "標題規則（非留言全文）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "猶豫",
+        "confidence": "中",
+        "evidence": "[請益] 金融股每個月公佈獲利的問題",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -280,7 +334,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "非投資內容",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "這波台股大跌感覺爆豪會吃到自己停損線砍掉全部換etf被上鳴嘲笑變膽小",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -357,7 +420,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
+      "method": "標題規則（非留言全文）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "理性分析",
+        "confidence": "高",
+        "evidence": "[心得] 自己做了一個台股籌碼整理網站",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -1080,10 +1152,10 @@
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "《妖妃沒走，台股先趴》EP04 封殺幫了敵國｜越封，華為越壯？",
-      "url": "https://www.youtube.com/watch?v=mnxJ0HWyD5s",
-      "publishedAt": "2026-12-14T14:59:02Z",
-      "sourceName": "Alston lifestyle",
+      "title": "1214夜盤..台指期多空關鍵想知道嗎（交易心法寫成書只是理財一種，雖然賺錢自己來就行，但交易是條長遠的路，關鍵點位希望可以幫助您.我的蝦皮商場，搜尋（決戰台指期當沖多空關鍵） #台指期 #熱門",
+      "url": "https://www.youtube.com/watch?v=YPtoBck-d8Y",
+      "publishedAt": "2026-12-14T15:27:01Z",
+      "sourceName": "台指期當沖多空關鍵",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1431,8 +1503,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 52,
-      "pushLabel": "52",
+      "pushScore": 64,
+      "pushLabel": "64",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1831,21 +1903,21 @@
     "個股熱度只統計有投資語境且非新聞轉貼的 G Top20 標題，不更改 G 排名或 TITAN 風控。"
   ],
   "semantic": {
-    "status": "partial",
+    "status": "verified",
     "model": "gemini-3.5-flash-lite",
-    "inferenceCalls": 0,
+    "inferenceCalls": 1,
     "cachedClassifications": 12,
-    "newlyClassified": 0,
-    "unclassified": 8,
-    "updatedAt": "2026-12-14T15:00:28.104Z",
-    "error": "Gemini HTTP 503",
+    "newlyClassified": 8,
+    "unclassified": 0,
+    "updatedAt": "2026-12-14T15:32:09.902Z",
+    "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
     "candidateCount": 20,
-    "classifiedCount": 12,
-    "investmentCount": 3,
+    "classifiedCount": 20,
+    "investmentCount": 6,
     "bullish": 0,
-    "bearish": 0,
-    "neutral": 3,
+    "bearish": 1,
+    "neutral": 5,
     "originalRuleCount": 20,
     "noTrade": true
   }
