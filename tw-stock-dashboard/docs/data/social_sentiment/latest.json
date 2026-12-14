@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-13T14:22:16.987088Z",
+  "generatedAt": "2026-12-14T02:43:05.076300Z",
   "sources": {
     "PTT": {
       "status": "ok",
@@ -8,12 +8,12 @@
       "url": "https://www.ptt.cc/atom/stock.xml",
       "freshCount": 13,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 6,
-      "pushLabelsFound": 15
+      "boardFreshCount": 8,
+      "pushLabelsFound": 12
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 27,
+      "freshCount": 35,
       "queryHealth": {
         "queriesAttempted": 12,
         "queriesSucceeded": 12,
@@ -43,35 +43,35 @@
     },
     "新聞": {
       "status": "ok",
-      "freshCount": 72
+      "freshCount": 56
     }
   },
   "social": {
-    "sample": 16,
+    "sample": 18,
     "bull": 0,
-    "bear": 1,
-    "neutral": 15,
-    "directional": 1,
+    "bear": 2,
+    "neutral": 16,
+    "directional": 2,
     "status": "已有樣本｜偏空討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
     "rawSample": 80,
-    "investmentDiscussion": 16,
-    "originalDiscussion": 16,
-    "repostedNews": 52,
+    "investmentDiscussion": 18,
+    "originalDiscussion": 18,
+    "repostedNews": 50,
     "unrelated": 12,
     "platformCounts": {
-      "PTT": 4,
-      "Bluesky": 12,
+      "PTT": 5,
+      "Bluesky": 13,
       "Threads": 0,
       "Instagram": 0
     }
   },
   "news": {
-    "sample": 72,
+    "sample": 56,
     "bull": 0,
-    "bear": 5,
-    "neutral": 67,
-    "directional": 5,
+    "bear": 2,
+    "neutral": 54,
+    "directional": 2,
     "status": "已有樣本｜偏空討論較多",
     "method": "只要有一篇有效公開貼文就視為已有樣本；關鍵詞僅供觀察，篇數少不代表市場共識，也不是留言全文分析"
   },
@@ -81,6 +81,326 @@
     "method": "僅 G 前20名、文章標題完全對上股票代號或公司名稱；無命中不列榜。至少3篇非新聞轉載且價量延伸才顯示過熱觀察，不代表買賣訊號"
   },
   "items": [
+    {
+      "platform": "PTT",
+      "title": "[請益] Q4不做股票，一整年白玩？",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797215825.A.BE5.html",
+      "publishedAt": "2026-12-14T02:37:05Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 4,
+      "pushLabel": "4",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "猶豫",
+        "confidence": "中",
+        "evidence": "[請益] Q4不做股票，一整年白玩？",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 美股反彈，日韓股勁揚，台股今天開高，早盤漲逾800點，站回37600點之上；台積電上漲65元，至2075元。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n4lvlmqwuu2r",
+      "publishedAt": "2026-12-14T02:34:56.365467Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "📢 美股反彈，日韓股勁揚，台股今天開高，早盤漲逾800點，站回37600點之上；台積電上漲65元，至2075元。",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "上週五加權指數才跌4149點，今天見費半漲4.24%，多數人第一反應就是開盤追，這正是最容易犯的錯。費半11日漲4.24%、台積電ADR漲2.07%法人認為有機會跌深反彈，都只是上週五的背景。我認為今天會開高震盪，關鍵在開高後量能是否回流，而非開盤那根。",
+      "url": "https://bsky.app/profile/eguzk-irratia.bsky.social/post/3n4lvc4r75s2c",
+      "publishedAt": "2026-12-14T02:29:37.657000Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "理性分析",
+        "confidence": "高",
+        "evidence": "上週五加權指數才跌4149點，今天見費半漲4.24%，多數人第一反應就是開盤追，這正是最容易犯的錯。",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "#中央社即時新聞 財經新聞 09:12 台股早盤漲逾800點 台積電漲65元 （中央社記者江明晏台北14日電）美股反彈，日韓股勁揚，台股今天開高，早盤漲逾800點，站回37600點之上；台積電上漲65元，至2075元。 www.cna.com.tw/news/afe/202… #新聞",
+      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n4lv2nniwif2",
+      "publishedAt": "2026-12-14T02:25:20Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 美國聯準會（Fed）升息及AI相關利空接連出現，台股上週重挫4149點，跌幅逾1成。投顧分析，美股費城半導體指數上週五勁揚逾4%、台指期夜盤彈升779點，有利台股反彈行情。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n4lsqdhtdw27",
+      "publishedAt": "2026-12-14T01:43:53.177674Z",
+      "stance": "偏空",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "📢 美國聯準會（Fed）升息及AI相關利空接連出現，台股上週重挫4149點，跌幅逾1成。",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 台積電驚人目標價出爐！小摩、大摩、花",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797212180.A.F48.html",
+      "publishedAt": "2026-12-14T01:36:20Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 58,
+      "pushLabel": "58",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 搶邊緣AI商機 IPC族群逆勢走強",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797211773.A.D0B.html",
+      "publishedAt": "2026-12-14T01:29:33Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 7,
+      "pushLabel": "7",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] GPT-6.3Astra 上線 陸業者 5 分鐘生成「",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797211750.A.0D6.html",
+      "publishedAt": "2026-12-14T01:29:10Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 23,
+      "pushLabel": "23",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "#中央社即時新聞 財經新聞 09:03 台股開盤漲507.57點 （中央社台北14日電）台北股市今天開盤漲507.57點，加權股價指數為37321.96點，成交金額新台幣99.51億元。1151214 www.cna.com.tw/news/afe/202… #新聞",
+      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n4lr5h32wza2",
+      "publishedAt": "2026-12-14T01:15:19Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "#中央社即時新聞 財經新聞 07:54 費半漲逾4%、台指期夜盤彈升 投顧：有利台股反彈 （中央社記者江明晏台北14日電）美國聯準會（Fed）升息及AI相關利空接連出現，台股上週重挫4149點，跌幅逾1成。投顧分析，美股費城半導體指數上週五勁揚逾4%、台指期夜盤彈升779點，有利台股反彈行情。 www.cna.c",
+      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n4lr56yoarb2",
+      "publishedAt": "2026-12-14T01:15:07Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 韓股暴跌逾4成是買點？李在明罕見喊話買",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797209933.A.0BB.html",
+      "publishedAt": "2026-12-14T00:58:53Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 50,
+      "pushLabel": "50",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 告別納坦雅胡路線！放棄推翻伊朗政權 以",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797209057.A.705.html",
+      "publishedAt": "2026-12-14T00:44:17Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 17,
+      "pushLabel": "17",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 台股國家隊衝年終作帳行情 力拚封關指數",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797208603.A.518.html",
+      "publishedAt": "2026-12-14T00:36:43Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 26,
+      "pushLabel": "26",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[閒聊] 2026/12/14 盤中閒聊",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797208243.A.5CF.html",
+      "publishedAt": "2026-12-14T00:30:43Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 100,
+      "pushLabel": "爆",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "本週事件密集：Oracle 財報、美國 PPI、台指期結算、台灣央行與 BOJ 決議。觀察觸發（非訊號）：台股開高守住 37,300 點附近且權值帶量、BTC 日收盤站上 51,100 美元，才重新評估。 以上為資訊整理，不構成投資建議。",
+      "url": "https://bsky.app/profile/sage-muse.bsky.social/post/3n4ln4nzh7k2v",
+      "publishedAt": "2026-12-14T00:03:24.495000Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "理性分析",
+        "confidence": "高",
+        "evidence": "本週事件密集：Oracle 財報、美國 PPI、台指期結算、台灣央行與 BOJ 決議。",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "12/14 市場早報｜今日無 A 級訊號，建議觀望 台股週五重挫 5.31%、週線跌逾一成，夜盤反彈只收復約三成跌點；美股週五半導體領彈但週線全黑、廣度不足。三邊方向、結構、量能未一致，不拿 B 級湊數。 #台股 #美股",
+      "url": "https://bsky.app/profile/sage-muse.bsky.social/post/3n4ln2hhhe22p",
+      "publishedAt": "2026-12-14T00:02:10.505000Z",
+      "stance": "偏空",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "理性分析",
+        "confidence": "高",
+        "evidence": "12/14 市場早報｜今日無 A 級訊號，建議觀望 台股週五重挫 5.31%、週線跌逾一成",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "台積電接受RE100的國際規範，是因為客戶要求，也就是要做生意就要符合客戶的標準。  對台灣出口導向的製造業與供應鏈來說，由於不少國際品牌客戶都是 RE100 成員，採購綠電憑證（如 T-REC）、簽署購售電合約（PPA）或自建光電仍是最直接符合 RE100 要求的做法。 順道一提，RE100的國際規範用電是再生能",
+      "url": "https://bsky.app/profile/tingyu-wang.bsky.social/post/3n4lmrbrwnk2v",
+      "publishedAt": "2026-12-13T23:57:02.562000Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 小摩：台股超賣 獲利預期仍強 16 檔跌深",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797205104.A.C12.html",
+      "publishedAt": "2026-12-13T23:38:24Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 115年 證券、期貨公司 11月自結 eps",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797176471.A.D5C.html",
+      "publishedAt": "2026-12-13T15:41:11Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 3494 誠研 立可得資通安全事件及服務恢復",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797174537.A.C49.html",
+      "publishedAt": "2026-12-13T15:08:57Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 美國 AI 模型拉開領先差距！性能霸榜前十",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797172566.A.6C9.html",
+      "publishedAt": "2026-12-13T14:36:06Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 股市崩跌只是序曲，負財富效應來了",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797171782.A.CAE.html",
+      "publishedAt": "2026-12-13T14:23:02Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
     {
       "platform": "Bluesky",
       "title": "📢 受市場對AI前景疑慮影響，10月台股與美國那斯達克綜合指數雙雙下跌逾5%，拖累金融業投資。金管會統計顯示，若用市價計算，2026年10月底金融三業國內外股票投資餘額為新台幣5兆5245億元，月減5200億元或8.6%；其中，銀行單月減碼台股157億元，券商同步大砍台股326.34億元。",
@@ -121,10 +441,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 59,
-      "pushLabel": "59",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -135,10 +452,7 @@
       "contentType": "非投資話題",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 34,
-      "pushLabel": "34",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -160,10 +474,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 35,
-      "pushLabel": "35",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -174,10 +485,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 8,
-      "pushLabel": "8",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -210,10 +518,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 68,
-      "pushLabel": "68",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "Bluesky",
@@ -246,10 +551,7 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 17,
-      "pushLabel": "17",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -844,293 +1146,15 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 繼馬斯克、戴爾後！Anthropic共同創辦人",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797047455.A.D9E.html",
-      "publishedAt": "2026-12-12T03:50:55Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 納斯達克100指數年度調出CoreWeave",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797046166.A.3D0.html",
-      "publishedAt": "2026-12-12T03:29:26Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "Bluesky",
-      "title": "今日無 A 級訊號，建議觀望，不追價、不貼支撐做空。重新評估條件：台積電守 2,000 且外資賣超收斂、SOX 反彈延續、BTC 收復 $50,000，三者至少其二。以上為資訊整理，不構成投資建議。",
-      "url": "https://bsky.app/profile/sage-muse.bsky.social/post/3n4gwuf4zpc2x",
-      "publishedAt": "2026-12-12T03:14:25.465000Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "投資意見",
-        "stance": "中立／難判",
-        "emotion": "理性分析",
-        "confidence": "高",
-        "evidence": "今日無 A 級訊號，建議觀望，不追價、不貼支撐做空。",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "Bluesky",
-      "title": "市場全面防守：台股週五暴跌 2,065.73 點（-5.31%）收 36,814.39，今日週六休市；美股週五僅晶片股窄幅反彈，本週三大指數仍跌逾 2.5%。三邊無 A 級訊號，今日觀望。#台股 #美股",
-      "url": "https://bsky.app/profile/sage-muse.bsky.social/post/3n4gwth6zhc2x",
-      "publishedAt": "2026-12-12T03:13:54.074000Z",
-      "stance": "偏空",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "投資意見",
-        "stance": "偏空",
-        "emotion": "理性分析",
-        "confidence": "高",
-        "evidence": "市場全面防守：台股週五暴跌 2,065.73 點（-5.31%）",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "Bluesky",
-      "title": "台灣焦點：台股急跌後海外科技股反彈　台積電ADR收漲2.07% 看點： 1. 既有全週市場統計：沿用既有脈絡：證交所統計台股本週下跌10.13%，上市公司總市值較上週減少約13.56兆元。時間為既有報導更新時間。 2. 既有夜盤收盤結果：沿用最新既有脈絡：台指期夜盤收37301點，上漲779點。本輪報導再次確認相同結",
-      "url": "https://bsky.app/profile/surltw.bsky.social/post/3n4gvmi5nu52q",
-      "publishedAt": "2026-12-12T02:52:06.312000Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "新聞轉載",
-        "stance": "中立／難判",
-        "emotion": "中性／難判",
-        "confidence": "高",
-        "evidence": "台灣焦點：台股急跌後海外科技股反彈　台積電ADR收漲2.07%",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 年底作帳行情 投信搶布局15檔",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797043276.A.BD2.html",
-      "publishedAt": "2026-12-12T02:41:16Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 世界主要股市年漲幅排行12/11",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797041039.A.7A9.html",
-      "publishedAt": "2026-12-12T02:03:59Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] OpenAI 11月對主要客戶銷售額大幅下降，4",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797039403.A.789.html",
-      "publishedAt": "2026-12-12T01:36:43Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 告別便宜新台幣時代？銀行掀LCR防衛戰",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797036649.A.C1D.html",
-      "publishedAt": "2026-12-12T00:50:49Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] GPT-6.3 Astra突襲上線！　主打24小時持",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797036605.A.742.html",
-      "publishedAt": "2026-12-12T00:50:05Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 金融三業獲利亮眼 莊琇媛：台基本面佳 無",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797035222.A.9A1.html",
-      "publishedAt": "2026-12-12T00:27:02Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳對中國「天真到令人驚訝」 余茂春",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797034649.A.FAB.html",
-      "publishedAt": "2026-12-12T00:17:29Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 日本樂天證券個資外洩的賠償方案出爐了",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797032971.A.093.html",
-      "publishedAt": "2026-12-11T23:49:31Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 別再指望Fed救股市！華許一句「沒那麼關",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797010700.A.E9C.html",
-      "publishedAt": "2026-12-11T17:38:20Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] AI熱潮引發市場震盪　美股週五止跌反彈",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797009851.A.1AB.html",
-      "publishedAt": "2026-12-11T17:24:11Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[標的] NVDL奈米多",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797008803.A.9F5.html",
-      "publishedAt": "2026-12-11T17:06:43Z",
-      "stance": "中立／難判",
-      "contentType": "非投資話題",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳對中國「天真到令人驚訝」 余茂春",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797008337.A.239.html",
-      "publishedAt": "2026-12-11T16:58:57Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳案 美新國會要續追",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797005831.A.936.html",
-      "publishedAt": "2026-12-11T16:17:11Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[標的] 日友8341 慢多",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797002811.A.C3C.html",
-      "publishedAt": "2026-12-11T15:26:51Z",
-      "stance": "中立／難判",
-      "contentType": "非投資話題",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 主動ETF/外資共同買賣超排行 (12/11)",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797002015.A.83D.html",
-      "publishedAt": "2026-12-11T15:13:35Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "Bluesky",
-      "title": "台灣焦點：台股本週跌10.13%　上市公司市值減少13.56兆元 看點： 1. 台股單日下跌5.31%：加權指數收36814.39點，下跌2065.73點，成交值5761.73億元。時間為一般交易收盤時間。 2. 金管會說明穩定措施執行情形：中央社更新報導，金管會公布11月23日至12月10日借券與融券賣出占比下降等",
-      "url": "https://bsky.app/profile/surltw.bsky.social/post/3n4fmk4oz3g2i",
-      "publishedAt": "2026-12-11T14:37:03.778000Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "新聞轉載",
-        "stance": "中立／難判",
-        "emotion": "中性／難判",
-        "confidence": "高",
-        "evidence": "台灣焦點：台股本週跌10.13%　上市公司市值減少13.56兆元",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 恒大汽車下市案 12月14日生效",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1796999064.A.65A.html",
-      "publishedAt": "2026-12-11T14:24:24Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "台積電重挫250元",
-      "url": "https://www.youtube.com/watch?v=54RUE1u39L8",
-      "publishedAt": "2026-12-13T14:01:59Z",
-      "sourceName": "投資趣",
+      "title": "12 14早盤：暴跌4149點後，反彈先看台積電 #台股 #台灣股市 #股票 #投資理財 #財經 #台積電 #AI概念股",
+      "url": "https://www.youtube.com/watch?v=V4U_58sReLk",
+      "publishedAt": "2026-12-14T02:41:26Z",
+      "sourceName": "收盤總覽",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1470,51 +1494,65 @@
   "pttNewsItems": [
     {
       "platform": "PTT",
-      "title": "[新聞] 總統宣布台灣智慧國家行動方案",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797159499.A.4C6.html",
-      "publishedAt": "2026-12-13T10:58:19Z",
+      "title": "[新聞] 台積電驚人目標價出爐！小摩、大摩、花",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797212180.A.F48.html",
+      "publishedAt": "2026-12-14T01:36:20Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 68,
-      "pushLabel": "68",
+      "pushScore": 58,
+      "pushLabel": "58",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
       "platform": "PTT",
-      "title": "[新聞] 美國17州遭AI網攻癱瘓政府系統！馬里蘭州",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797166328.A.FE5.html",
-      "publishedAt": "2026-12-13T12:52:08Z",
+      "title": "[新聞] 韓股暴跌逾4成是買點？李在明罕見喊話買",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797209933.A.0BB.html",
+      "publishedAt": "2026-12-14T00:58:53Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 59,
-      "pushLabel": "59",
+      "pushScore": 50,
+      "pushLabel": "50",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
       "platform": "PTT",
-      "title": "[情報] AI泡沫破裂！？CRWV被踢出那斯達克",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797162283.A.449.html",
-      "publishedAt": "2026-12-13T11:44:43Z",
+      "title": "[新聞] 台股國家隊衝年終作帳行情 力拚封關指數",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797208603.A.518.html",
+      "publishedAt": "2026-12-14T00:36:43Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 35,
-      "pushLabel": "35",
+      "pushScore": 26,
+      "pushLabel": "26",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
       "platform": "PTT",
-      "title": "[新聞] 「狂買」後喊「保護本金」精神錯亂？阮慕",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797157588.A.F00.html",
-      "publishedAt": "2026-12-13T10:26:28Z",
+      "title": "[新聞] GPT-6.3Astra 上線 陸業者 5 分鐘生成「",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797211750.A.0D6.html",
+      "publishedAt": "2026-12-14T01:29:10Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 23,
+      "pushLabel": "23",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 告別納坦雅胡路線！放棄推翻伊朗政權 以",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797209057.A.705.html",
+      "publishedAt": "2026-12-14T00:44:17Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
@@ -1526,6 +1564,97 @@
     },
     {
       "platform": "PTT",
+      "title": "[新聞] 搶邊緣AI商機 IPC族群逆勢走強",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797211773.A.D0B.html",
+      "publishedAt": "2026-12-14T01:29:33Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 7,
+      "pushLabel": "7",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 小摩：台股超賣 獲利預期仍強 16 檔跌深",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797205104.A.C12.html",
+      "publishedAt": "2026-12-13T23:38:24Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 115年 證券、期貨公司 11月自結 eps",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797176471.A.D5C.html",
+      "publishedAt": "2026-12-13T15:41:11Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 3494 誠研 立可得資通安全事件及服務恢復",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797174537.A.C49.html",
+      "publishedAt": "2026-12-13T15:08:57Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 美國 AI 模型拉開領先差距！性能霸榜前十",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797172566.A.6C9.html",
+      "publishedAt": "2026-12-13T14:36:06Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 股市崩跌只是序曲，負財富效應來了",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797171782.A.CAE.html",
+      "publishedAt": "2026-12-13T14:23:02Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 美國17州遭AI網攻癱瘓政府系統！馬里蘭州",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797166328.A.FE5.html",
+      "publishedAt": "2026-12-13T12:52:08Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] AI泡沫破裂！？CRWV被踢出那斯達克",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797162283.A.449.html",
+      "publishedAt": "2026-12-13T11:44:43Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
       "title": "[新聞] 尊界V800換金屬支架 無任何說明 車主等交",
       "url": "https://www.ptt.cc/bbs/Stock/M.1797162031.A.CB8.html",
       "publishedAt": "2026-12-13T11:40:31Z",
@@ -1533,10 +1662,29 @@
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 8,
-      "pushLabel": "8",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 總統宣布台灣智慧國家行動方案",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797159499.A.4C6.html",
+      "publishedAt": "2026-12-13T10:58:19Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 「狂買」後喊「保護本金」精神錯亂？阮慕",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797157588.A.F00.html",
+      "publishedAt": "2026-12-13T10:26:28Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -1779,149 +1927,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 繼馬斯克、戴爾後！Anthropic共同創辦人",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797047455.A.D9E.html",
-      "publishedAt": "2026-12-12T03:50:55Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 納斯達克100指數年度調出CoreWeave",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797046166.A.3D0.html",
-      "publishedAt": "2026-12-12T03:29:26Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 年底作帳行情 投信搶布局15檔",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797043276.A.BD2.html",
-      "publishedAt": "2026-12-12T02:41:16Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 世界主要股市年漲幅排行12/11",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797041039.A.7A9.html",
-      "publishedAt": "2026-12-12T02:03:59Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] OpenAI 11月對主要客戶銷售額大幅下降，4",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797039403.A.789.html",
-      "publishedAt": "2026-12-12T01:36:43Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 告別便宜新台幣時代？銀行掀LCR防衛戰",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797036649.A.C1D.html",
-      "publishedAt": "2026-12-12T00:50:49Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] GPT-6.3 Astra突襲上線！　主打24小時持",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797036605.A.742.html",
-      "publishedAt": "2026-12-12T00:50:05Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 金融三業獲利亮眼 莊琇媛：台基本面佳 無",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797035222.A.9A1.html",
-      "publishedAt": "2026-12-12T00:27:02Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳對中國「天真到令人驚訝」 余茂春",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797034649.A.FAB.html",
-      "publishedAt": "2026-12-12T00:17:29Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 日本樂天證券個資外洩的賠償方案出爐了",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797032971.A.093.html",
-      "publishedAt": "2026-12-11T23:49:31Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 別再指望Fed救股市！華許一句「沒那麼關",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797010700.A.E9C.html",
-      "publishedAt": "2026-12-11T17:38:20Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] AI熱潮引發市場震盪　美股週五止跌反彈",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797009851.A.1AB.html",
-      "publishedAt": "2026-12-11T17:24:11Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 黃仁勳對中國「天真到令人驚訝」 余茂春",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797008337.A.239.html",
-      "publishedAt": "2026-12-11T16:58:57Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1937,19 +1942,19 @@
     "status": "verified",
     "model": "gemini-3.5-flash-lite",
     "inferenceCalls": 1,
-    "cachedClassifications": 13,
-    "newlyClassified": 3,
+    "cachedClassifications": 12,
+    "newlyClassified": 6,
     "unclassified": 0,
-    "updatedAt": "2026-12-13T14:22:21.307Z",
+    "updatedAt": "2026-12-14T02:43:08.820Z",
     "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 16,
-    "classifiedCount": 16,
-    "investmentCount": 5,
+    "candidateCount": 18,
+    "classifiedCount": 18,
+    "investmentCount": 7,
     "bullish": 0,
-    "bearish": 1,
-    "neutral": 4,
-    "originalRuleCount": 16,
+    "bearish": 0,
+    "neutral": 7,
+    "originalRuleCount": 18,
     "noTrade": true
   }
 }
