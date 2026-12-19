@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-19T02:20:14.778661Z",
+  "generatedAt": "2026-12-19T04:58:00.644251Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 19,
+      "freshCount": 18,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 3,
-      "pushLabelsFound": 7
+      "boardFreshCount": 5,
+      "pushLabelsFound": 9
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 44,
+      "freshCount": 43,
       "queryHealth": {
         "queriesAttempted": 12,
         "queriesSucceeded": 12,
@@ -47,21 +47,21 @@
     }
   },
   "social": {
-    "sample": 18,
+    "sample": 19,
     "bull": 2,
     "bear": 0,
-    "neutral": 16,
+    "neutral": 17,
     "directional": 2,
     "status": "已有樣本｜偏多討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
     "rawSample": 80,
-    "investmentDiscussion": 18,
-    "originalDiscussion": 18,
+    "investmentDiscussion": 19,
+    "originalDiscussion": 19,
     "repostedNews": 54,
-    "unrelated": 8,
+    "unrelated": 7,
     "platformCounts": {
       "PTT": 7,
-      "Bluesky": 11,
+      "Bluesky": 12,
       "Threads": 0,
       "Instagram": 0
     }
@@ -83,6 +83,60 @@
   "items": [
     {
       "platform": "PTT",
+      "title": "[新聞] AI代理人上線推動供應鏈 台廠8雄出列",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797653241.A.775.html",
+      "publishedAt": "2026-12-19T04:07:21Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 8,
+      "pushLabel": "8",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "他們看著台股會說：「川投顧說的沒錯，你不要聽其言，要觀其行。」 反共反的是網上簡體字小夥伴，反的是左派，川普是台派川粉心中永遠的紅太陽。",
+      "url": "https://bsky.app/profile/greenkoala.bsky.social/post/3n4yms4elks2z",
+      "publishedAt": "2026-12-19T04:02:07.039000Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "非投資內容",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "他們看著台股會說：「川投顧說的沒錯，你不要聽其言，要觀其行。」",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "PTT",
+      "title": "[請益] 請問有人也想加開永豐期貨賬戶嗎",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797651485.A.9A5.html",
+      "publishedAt": "2026-12-19T03:38:05Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "非投資內容",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "[請益] 請問有人也想加開永豐期貨賬戶嗎",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "PTT",
       "title": "[新聞] AIT密電曝光！台灣成輝達AI晶片走私樞紐",
       "url": "https://www.ptt.cc/bbs/Stock/M.1797646192.A.4DF.html",
       "publishedAt": "2026-12-19T02:09:52Z",
@@ -91,8 +145,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 14,
-      "pushLabel": "14",
+      "pushScore": 100,
+      "pushLabel": "爆",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -125,8 +179,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 63,
-      "pushLabel": "63",
+      "pushScore": 100,
+      "pushLabel": "爆",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1090,57 +1144,15 @@
         "evidence": "台指期 站不上4萬點就給我下去",
         "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
       }
-    },
-    {
-      "platform": "PTT",
-      "title": "[標的] 10口台指期 多 -跌深反彈，年底作帳拚",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797560476.A.9DE.html",
-      "publishedAt": "2026-12-18T02:21:16Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "投資意見",
-        "stance": "偏多",
-        "emotion": "理性分析",
-        "confidence": "高",
-        "evidence": "10口台指期 多 -跌深反彈，年底作帳拚",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 記憶體現貨價格修正，SK 海力士郭魯正澄A",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797560275.A.0D8.html",
-      "publishedAt": "2026-12-18T02:17:55Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[心得] 大家來吹啊",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797559694.A.C47.html",
-      "publishedAt": "2026-12-18T02:08:14Z",
-      "stance": "中立／難判",
-      "contentType": "非投資話題",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "浩呆的台指期直播日誌-1218夜盤",
-      "url": "https://www.youtube.com/watch?v=YBIS-3zNlDc",
-      "publishedAt": "2026-12-19T02:16:36Z",
-      "sourceName": "浩呆的國際",
+      "title": "台指期夜盤飆 842 點逼近四萬！下週偏多開高但要盯這 3 件事｜《韭菜的春天》本週回顧與下週展望",
+      "url": "https://www.youtube.com/watch?v=jjHOuPmx3Z8",
+      "publishedAt": "2026-12-19T04:03:27Z",
+      "sourceName": "韭菜的春天",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1480,20 +1492,6 @@
   "pttNewsItems": [
     {
       "platform": "PTT",
-      "title": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797642235.A.2FE.html",
-      "publishedAt": "2026-12-19T01:03:55Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 63,
-      "pushLabel": "63",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
       "title": "[新聞] AIT密電曝光！台灣成輝達AI晶片走私樞紐",
       "url": "https://www.ptt.cc/bbs/Stock/M.1797646192.A.4DF.html",
       "publishedAt": "2026-12-19T02:09:52Z",
@@ -1502,8 +1500,36 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 14,
-      "pushLabel": "14",
+      "pushScore": 100,
+      "pushLabel": "爆",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 美國出口黑名單新增47個實體 台灣占12筆",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797642235.A.2FE.html",
+      "publishedAt": "2026-12-19T01:03:55Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 100,
+      "pushLabel": "爆",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] AI代理人上線推動供應鏈 台廠8雄出列",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1797653241.A.775.html",
+      "publishedAt": "2026-12-19T04:07:21Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 8,
+      "pushLabel": "8",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1912,17 +1938,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 日本央行升息1碼！37年來首見一年內三度",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1797567406.A.E75.html",
-      "publishedAt": "2026-12-18T04:16:46Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1938,19 +1953,19 @@
     "status": "verified",
     "model": "gemini-3.5-flash-lite",
     "inferenceCalls": 1,
-    "cachedClassifications": 14,
-    "newlyClassified": 4,
+    "cachedClassifications": 17,
+    "newlyClassified": 2,
     "unclassified": 0,
-    "updatedAt": "2026-12-19T02:20:20.237Z",
+    "updatedAt": "2026-12-19T04:58:05.935Z",
     "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 18,
-    "classifiedCount": 18,
-    "investmentCount": 8,
-    "bullish": 3,
+    "candidateCount": 19,
+    "classifiedCount": 19,
+    "investmentCount": 7,
+    "bullish": 2,
     "bearish": 1,
     "neutral": 4,
-    "originalRuleCount": 18,
+    "originalRuleCount": 19,
     "noTrade": true
   }
 }
