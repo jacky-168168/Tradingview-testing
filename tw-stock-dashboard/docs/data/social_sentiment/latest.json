@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T14:00:22.805170Z",
+  "generatedAt": "2026-12-24T16:23:29.457399Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 20,
+      "freshCount": 17,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 5,
-      "pushLabelsFound": 8
+      "boardFreshCount": 8,
+      "pushLabelsFound": 12
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 47,
+      "freshCount": 48,
       "queryHealth": {
         "queriesAttempted": 12,
         "queriesSucceeded": 12,
@@ -43,34 +43,34 @@
     },
     "新聞": {
       "status": "ok",
-      "freshCount": 71
+      "freshCount": 70
     }
   },
   "social": {
-    "sample": 16,
+    "sample": 17,
     "bull": 1,
     "bear": 0,
-    "neutral": 15,
+    "neutral": 16,
     "directional": 1,
     "status": "已有樣本｜偏多討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
     "rawSample": 80,
-    "investmentDiscussion": 16,
-    "originalDiscussion": 16,
-    "repostedNews": 57,
+    "investmentDiscussion": 17,
+    "originalDiscussion": 17,
+    "repostedNews": 56,
     "unrelated": 7,
     "platformCounts": {
       "PTT": 1,
-      "Bluesky": 15,
+      "Bluesky": 16,
       "Threads": 0,
       "Instagram": 0
     }
   },
   "news": {
-    "sample": 71,
+    "sample": 70,
     "bull": 0,
     "bear": 0,
-    "neutral": 71,
+    "neutral": 70,
     "directional": 0,
     "status": "已有樣本｜尚無明確多空方向",
     "method": "只要有一篇有效公開貼文就視為已有樣本；關鍵詞僅供觀察，篇數少不代表市場共識，也不是留言全文分析"
@@ -83,6 +83,76 @@
   "items": [
     {
       "platform": "PTT",
+      "title": "[新聞] 平安夜反彈700點全是假象？陳嘉偉急補一",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798129034.A.032.html",
+      "publishedAt": "2026-12-24T16:17:14Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 3,
+      "pushLabel": "3",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 黃仁勳台上拚酒！PwC美國執行長被爆「喝",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798125903.A.9B0.html",
+      "publishedAt": "2026-12-24T15:25:03Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 34,
+      "pushLabel": "34",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 主動ETF/外資共同買賣超排行 (12/24)",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798124270.A.548.html",
+      "publishedAt": "2026-12-24T14:57:50Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 國安基金今年11月6日宣布進場護盤，外界關注護盤成效。金管會統計顯示，統計11月9日至12月23日，台股下跌6.12%。至於如何解讀，金管會表示，「這都是市場表現」，持續督導櫃買中心與證交所，提升「台股儀表板」的透明度。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n5gdai5b6z2l",
+      "publishedAt": "2026-12-24T14:48:28.023249Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "國安基金今年11月6日宣布進場護盤，外界關注護盤成效",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "#中央社即時新聞 財經新聞 21:26 國安基金護盤逾月台股跌逾6% 亞股日韓漲、中港星跌 （中央社記者蘇思云台北24日電）國安基金今年11月6日宣布進場護盤，外界關注護盤成效。金管會統計顯示，統計11月9日至12月23日，台股下跌6.12%。至於如何解讀，金管會表示，「這都是市場表現」，持續督導櫃買中心與證交所，",
+      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n5gcjuvqsgv2",
+      "publishedAt": "2026-12-24T14:35:42Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "PTT",
       "title": "[情報] 2645長榮航太 線上學習系統發生資安事件",
       "url": "https://www.ptt.cc/bbs/Stock/M.1798120306.A.CEF.html",
       "publishedAt": "2026-12-24T13:51:46Z",
@@ -91,8 +161,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 4,
-      "pushLabel": "4",
+      "pushScore": 12,
+      "pushLabel": "12",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -105,8 +175,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 29,
-      "pushLabel": "29",
+      "pushScore": 52,
+      "pushLabel": "52",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -119,8 +189,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 9,
-      "pushLabel": "9",
+      "pushScore": 10,
+      "pushLabel": "10",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -133,8 +203,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 32,
-      "pushLabel": "32",
+      "pushScore": 37,
+      "pushLabel": "37",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -157,7 +227,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "美中貿易戰延長休兵，緩解市場緊張情緒",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -168,7 +247,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "投資人暫時擱置美國會通過晶片法案是否引爆晶片戰疑慮",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "Bluesky",
@@ -179,7 +267,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "台股平安夜漲768點，成交量卻少了兩成",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -256,7 +353,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "非投資內容",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "翻了一下2000年的央行年報，發現一組有趣的數字",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -860,7 +966,7 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "method": "標題規則（非留言全文）",
       "semantic": {
         "model": "gemini-3.5-flash-lite",
         "intent": "非投資內容",
@@ -1029,70 +1135,15 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 紐時：SpaceX 成輝達最大客戶 包辦明年1/",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798035592.A.833.html",
-      "publishedAt": "2026-12-23T14:19:52Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 國安基金闢謠：9次護盤均獲利 合計繳庫66",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798035096.A.59F.html",
-      "publishedAt": "2026-12-23T14:11:36Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 美國11月核心PCE超預期年升3.4% 市場仍押",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798033745.A.AF1.html",
-      "publishedAt": "2026-12-23T13:49:05Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 美國11月核心PCE數據",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798033386.A.3C9.html",
-      "publishedAt": "2026-12-23T13:43:06Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 115年12月23日信用交易統計",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798033113.A.BB1.html",
-      "publishedAt": "2026-12-23T13:38:33Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "12/24 台指期淨空增 881 口，外資空單實際增加幾口？ #Shorts",
-      "url": "https://www.youtube.com/watch?v=I3jqzra_djQ",
-      "publishedAt": "2026-12-24T13:59:09Z",
-      "sourceName": "輕轉生活",
+      "title": "EP.08 台股大漲769點！台積電吃雞腿，散戶啃雞翅｜Stock Market Rally & Christmas Roast Chicken #shorts #台股 #cooking",
+      "url": "https://www.youtube.com/watch?v=See-pVLE2eQ",
+      "publishedAt": "2026-12-24T16:11:21Z",
+      "sourceName": "股災女子的廚房Crash & Cook",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1432,20 +1483,6 @@
   "pttNewsItems": [
     {
       "platform": "PTT",
-      "title": "[新聞] 二手輝達AI晶片供過於求 衛報揭融資隱憂",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798113464.A.348.html",
-      "publishedAt": "2026-12-24T11:57:44Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 32,
-      "pushLabel": "32",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
       "title": "[情報] 115年12月24日信用交易統計",
       "url": "https://www.ptt.cc/bbs/Stock/M.1798118956.A.40B.html",
       "publishedAt": "2026-12-24T13:29:16Z",
@@ -1454,22 +1491,36 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 29,
-      "pushLabel": "29",
+      "pushScore": 52,
+      "pushLabel": "52",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
       "platform": "PTT",
-      "title": "[情報] 5863 瑞興銀 開戶平台及網路銀行服務疑似",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798117427.A.1A0.html",
-      "publishedAt": "2026-12-24T13:03:47Z",
+      "title": "[新聞] 二手輝達AI晶片供過於求 衛報揭融資隱憂",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798113464.A.348.html",
+      "publishedAt": "2026-12-24T11:57:44Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 9,
-      "pushLabel": "9",
+      "pushScore": 37,
+      "pushLabel": "37",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 黃仁勳台上拚酒！PwC美國執行長被爆「喝",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798125903.A.9B0.html",
+      "publishedAt": "2026-12-24T15:25:03Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 34,
+      "pushLabel": "34",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1482,9 +1533,48 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 4,
-      "pushLabel": "4",
+      "pushScore": 12,
+      "pushLabel": "12",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 5863 瑞興銀 開戶平台及網路銀行服務疑似",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798117427.A.1A0.html",
+      "publishedAt": "2026-12-24T13:03:47Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 10,
+      "pushLabel": "10",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 平安夜反彈700點全是假象？陳嘉偉急補一",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798129034.A.032.html",
+      "publishedAt": "2026-12-24T16:17:14Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 3,
+      "pushLabel": "3",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[情報] 主動ETF/外資共同買賣超排行 (12/24)",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798124270.A.548.html",
+      "publishedAt": "2026-12-24T14:57:50Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -1848,39 +1938,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 傷敵一千、自損八百？美國《MATCH法案》",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798036357.A.6BD.html",
-      "publishedAt": "2026-12-23T14:32:37Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 紐時：SpaceX 成輝達最大客戶 包辦明年1/",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798035592.A.833.html",
-      "publishedAt": "2026-12-23T14:19:52Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 國安基金闢謠：9次護盤均獲利 合計繳庫66",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798035096.A.59F.html",
-      "publishedAt": "2026-12-23T14:11:36Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1893,22 +1950,22 @@
     "個股熱度只統計有投資語境且非新聞轉貼的 G Top20 標題，不更改 G 排名或 TITAN 風控。"
   ],
   "semantic": {
-    "status": "partial",
+    "status": "verified",
     "model": "gemini-3.5-flash-lite",
-    "inferenceCalls": 0,
+    "inferenceCalls": 1,
     "cachedClassifications": 12,
-    "newlyClassified": 0,
-    "unclassified": 4,
-    "updatedAt": "2026-12-24T14:00:29.330Z",
-    "error": "Gemini HTTP 503",
+    "newlyClassified": 5,
+    "unclassified": 0,
+    "updatedAt": "2026-12-24T16:23:33.995Z",
+    "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 16,
-    "classifiedCount": 12,
+    "candidateCount": 17,
+    "classifiedCount": 17,
     "investmentCount": 1,
     "bullish": 1,
     "bearish": 0,
     "neutral": 0,
-    "originalRuleCount": 16,
+    "originalRuleCount": 17,
     "noTrade": true
   }
 }
