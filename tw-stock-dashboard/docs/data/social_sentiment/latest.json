@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-26T05:46:32.936524Z",
+  "generatedAt": "2026-12-26T07:11:41.657432Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 13,
+      "freshCount": 12,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 3,
+      "boardFreshCount": 2,
       "pushLabelsFound": 5
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 32,
+      "freshCount": 28,
       "queryHealth": {
         "queriesAttempted": 12,
         "queriesSucceeded": 12,
@@ -91,8 +91,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 38,
-      "pushLabel": "38",
+      "pushScore": 55,
+      "pushLabel": "55",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -105,8 +105,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 38,
-      "pushLabel": "38",
+      "pushScore": 71,
+      "pushLabel": "71",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -140,7 +140,16 @@
       "contentType": "投資討論",
       "investmentEligible": true,
       "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "2026年台股只剩最後4個交易日",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
     },
     {
       "platform": "PTT",
@@ -1106,10 +1115,10 @@
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "6百萬滾到1千5百萬 美台ETF這樣挑就對？｜#黃斐瑜｜#超馬芭樂｜#金臨天下 20261226 美股金週報  @TVBSFinanceLive #ETF #美股 #台股",
-      "url": "https://www.youtube.com/watch?v=Dp-3o5qQORY",
-      "publishedAt": "2026-12-26T05:00:10Z",
-      "sourceName": "TVBS財經",
+      "title": "【多空關鍵】晶片禁令上路!台股反攻還是反轉?",
+      "url": "https://www.youtube.com/watch?v=SYKSqeELUAc",
+      "publishedAt": "2026-12-26T07:05:49Z",
+      "sourceName": "謝晨彥分析師-摩爾證券投顧",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1449,20 +1458,6 @@
   "pttNewsItems": [
     {
       "platform": "PTT",
-      "title": "[新聞] 中國準備反擊川普晶片管制？專家揭北京恐",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798258846.A.21C.html",
-      "publishedAt": "2026-12-26T04:20:46Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "pushScore": 38,
-      "pushLabel": "38",
-      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
-    },
-    {
-      "platform": "PTT",
       "title": "[新聞] 麥肯錫報告：台灣半導體優勢不只工時長，",
       "url": "https://www.ptt.cc/bbs/Stock/M.1798257390.A.416.html",
       "publishedAt": "2026-12-26T03:56:30Z",
@@ -1471,8 +1466,22 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 38,
-      "pushLabel": "38",
+      "pushScore": 71,
+      "pushLabel": "71",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 中國準備反擊川普晶片管制？專家揭北京恐",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798258846.A.21C.html",
+      "publishedAt": "2026-12-26T04:20:46Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 55,
+      "pushLabel": "55",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1904,17 +1913,17 @@
     "個股熱度只統計有投資語境且非新聞轉貼的 G Top20 標題，不更改 G 排名或 TITAN 風控。"
   ],
   "semantic": {
-    "status": "partial",
+    "status": "verified",
     "model": "gemini-3.5-flash-lite",
-    "inferenceCalls": 0,
+    "inferenceCalls": 1,
     "cachedClassifications": 15,
-    "newlyClassified": 0,
-    "unclassified": 1,
-    "updatedAt": "2026-12-26T05:46:41.386Z",
-    "error": "Gemini HTTP 503",
+    "newlyClassified": 1,
+    "unclassified": 0,
+    "updatedAt": "2026-12-26T07:11:48.804Z",
+    "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
     "candidateCount": 16,
-    "classifiedCount": 15,
+    "classifiedCount": 16,
     "investmentCount": 2,
     "bullish": 1,
     "bearish": 0,
