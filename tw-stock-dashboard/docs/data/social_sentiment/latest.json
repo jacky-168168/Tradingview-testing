@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-27T02:50:57.452813Z",
+  "generatedAt": "2026-12-27T05:38:29.344409Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 14,
+      "freshCount": 12,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 3,
-      "pushLabelsFound": 10
+      "boardFreshCount": 4,
+      "pushLabelsFound": 13
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 16,
+      "freshCount": 18,
       "queryHealth": {
         "queriesAttempted": 12,
         "queriesSucceeded": 12,
@@ -43,34 +43,34 @@
     },
     "新聞": {
       "status": "ok",
-      "freshCount": 62
+      "freshCount": 58
     }
   },
   "social": {
-    "sample": 11,
+    "sample": 13,
     "bull": 0,
     "bear": 1,
-    "neutral": 10,
+    "neutral": 12,
     "directional": 1,
     "status": "已有樣本｜偏空討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
-    "rawSample": 61,
-    "investmentDiscussion": 11,
-    "originalDiscussion": 11,
-    "repostedNews": 41,
+    "rawSample": 60,
+    "investmentDiscussion": 13,
+    "originalDiscussion": 13,
+    "repostedNews": 38,
     "unrelated": 9,
     "platformCounts": {
-      "PTT": 4,
-      "Bluesky": 7,
+      "PTT": 3,
+      "Bluesky": 10,
       "Threads": 0,
       "Instagram": 0
     }
   },
   "news": {
-    "sample": 62,
+    "sample": 58,
     "bull": 0,
     "bear": 4,
-    "neutral": 58,
+    "neutral": 54,
     "directional": 4,
     "status": "已有樣本｜偏空討論較多",
     "method": "只要有一篇有效公開貼文就視為已有樣本；關鍵詞僅供觀察，篇數少不代表市場共識，也不是留言全文分析"
@@ -83,6 +83,77 @@
   "items": [
     {
       "platform": "PTT",
+      "title": "[新聞] 噴1.1萬點才能救哲哲！專家曝史詩級軋空",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798349682.A.69D.html",
+      "publishedAt": "2026-12-27T05:34:42Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "🧭 先猜一道題。 假設1月5日台股收在38,000點，聖誕行情上漲了，平安夜之後卻下跌了。 有可能嗎？ 從12/23收盤算起，上漲728.87點。 從12/24收盤算起，下跌40.02點。 差別剛好就是平安夜那一天。 大家常說的聖誕行情，取年底最後5個交易日，加上新年頭2個交易日。 今年平安夜剛好是第一天，",
+      "url": "https://bsky.app/profile/kevin7720826.bsky.social/post/3n5murda4h22c",
+      "publishedAt": "2026-12-27T05:18:05.381000Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "理性分析",
+        "confidence": "中",
+        "evidence": "🧭 先猜一道題。 假設1月5日台股收在38,000點",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 美股24日主要指數多數收高，費城半導體指數下跌0.9%，台指期夜盤下跌299點。投顧表示，年底關注集團與法人作帳，除輝達相關事件及利率走向外，晶片出口管制為市場重要變數。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n5mo3iuurm2d",
+      "publishedAt": "2026-12-27T03:18:30.612582Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "📢 美股24日主要指數多數收高，費城半導體指數下跌0.9%",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "Bluesky",
+      "title": "📢 春節送禮旺季將至，糕餅業者觀察，高價送禮與平價自用需求並存，消費朝向「K型」分化。面對近期台股震盪與原物料、人力成本壓力，業者從定價、包裝到商品組合各自出招，兼顧消費者預算與送禮需求，爭取年節商機。",
+      "url": "https://bsky.app/profile/cnataiwan.nzcow.com/post/3n5mo3abrzk23",
+      "publishedAt": "2026-12-27T03:18:21.596960Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "新聞轉載",
+        "stance": "中立／難判",
+        "emotion": "中性／難判",
+        "confidence": "高",
+        "evidence": "📢 春節送禮旺季將至，糕餅業者觀察，高價送禮與平價自用需求並存",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "PTT",
       "title": "[新聞] 國際大毒梟滲透輝達！高層疑收賄給晶片",
       "url": "https://www.ptt.cc/bbs/Stock/M.1798339089.A.51A.html",
       "publishedAt": "2026-12-27T02:38:09Z",
@@ -91,8 +162,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 6,
-      "pushLabel": "6",
+      "pushScore": 63,
+      "pushLabel": "63",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -127,8 +198,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 2,
-      "pushLabel": "2",
+      "pushScore": 3,
+      "pushLabel": "3",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -141,8 +212,8 @@
       "investmentEligible": true,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 10,
-      "pushLabel": "10",
+      "pushScore": 36,
+      "pushLabel": "36",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數",
       "semantic": {
         "model": "gemini-3.5-flash-lite",
@@ -795,79 +866,15 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 川普將簽晶片管制法案！稱許多細節由總",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798176022.A.08A.html",
-      "publishedAt": "2026-12-25T05:20:22Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[請益] 整天看回推買ETF的都什麼人",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798173058.A.DB9.html",
-      "publishedAt": "2026-12-25T04:30:58Z",
-      "stance": "中立／難判",
-      "contentType": "投資討論",
-      "investmentEligible": true,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）",
-      "semantic": {
-        "model": "gemini-3.5-flash-lite",
-        "intent": "投資意見",
-        "stance": "中立／難判",
-        "emotion": "猶豫",
-        "confidence": "中",
-        "evidence": "[請益] 整天看回推買ETF的都什麼人",
-        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
-      }
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] PC 品牌廠庫存警訊浮現，華碩、宏碁、微",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798170760.A.E67.html",
-      "publishedAt": "2026-12-25T03:52:40Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "Bluesky",
-      "title": "#中央社即時新聞 財經新聞 10:33 分析：美晶片管制對台積電影響有限 留意台廠客戶結構 （中央社記者吳家豪台北25日電）美國總統川普24日表示，很快將簽署晶片出口管制法案。分析師指出，對台積電等以美系客戶為主的業者直接影響有限，應關注中國與東南亞客戶及高階產品占比較高的台廠，且合規成本主要影響營業利益率而非毛利",
-      "url": "https://bsky.app/profile/pbs.pbs.idv.tw.ap.brid.gy/post/3n5howi6uf3y2",
-      "publishedAt": "2026-12-25T03:50:07Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 台股下周不妙！川普要簽晶片禁令 台指期夜",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798168722.A.77D.html",
-      "publishedAt": "2026-12-25T03:18:42Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "白話三問｜台股只剩4天封關，作帳行情是什麼？｜白話說財經",
-      "url": "https://www.youtube.com/watch?v=vDypZL3QcAM",
-      "publishedAt": "2026-12-27T02:37:47Z",
-      "sourceName": "白話說財經",
+      "title": "外資連續買進，為什麼股價還是不動 #台股",
+      "url": "https://www.youtube.com/watch?v=rbWVl5M9BSo",
+      "publishedAt": "2026-12-27T05:25:07Z",
+      "sourceName": "财经市场解析",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1215,9 +1222,20 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 6,
-      "pushLabel": "6",
+      "pushScore": 63,
+      "pushLabel": "63",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] 噴1.1萬點才能救哲哲！專家曝史詩級軋空",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798349682.A.69D.html",
+      "publishedAt": "2026-12-27T05:34:42Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）"
     },
     {
       "platform": "PTT",
@@ -1570,39 +1588,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 川普將簽晶片管制法案！稱許多細節由總",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798176022.A.08A.html",
-      "publishedAt": "2026-12-25T05:20:22Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] PC 品牌廠庫存警訊浮現，華碩、宏碁、微",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798170760.A.E67.html",
-      "publishedAt": "2026-12-25T03:52:40Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 台股下周不妙！川普要簽晶片禁令 台指期夜",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798168722.A.77D.html",
-      "publishedAt": "2026-12-25T03:18:42Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1618,19 +1603,19 @@
     "status": "verified",
     "model": "gemini-3.5-flash-lite",
     "inferenceCalls": 1,
-    "cachedClassifications": 8,
+    "cachedClassifications": 10,
     "newlyClassified": 3,
     "unclassified": 0,
-    "updatedAt": "2026-12-27T02:51:03.400Z",
+    "updatedAt": "2026-12-27T05:38:33.776Z",
     "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 11,
-    "classifiedCount": 11,
+    "candidateCount": 13,
+    "classifiedCount": 13,
     "investmentCount": 4,
     "bullish": 1,
     "bearish": 0,
     "neutral": 3,
-    "originalRuleCount": 11,
+    "originalRuleCount": 13,
     "noTrade": true
   }
 }
