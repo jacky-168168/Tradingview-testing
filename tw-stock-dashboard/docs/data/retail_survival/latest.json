@@ -10,8 +10,8 @@
     "tpexOpenApi": "https://www.tpex.org.tw/openapi/",
     "indexOhlcSource": "Yahoo Finance ^TWII，與資料源指數收盤核對後採用"
   },
-  "asOf": "2026-12-28",
-  "updatedAt": "2026-12-28T23:53:56.281219+00:00",
+  "asOf": "2026-12-29",
+  "updatedAt": "2026-12-29T21:22:18.077238+00:00",
   "rows": [
     {
       "date": "2026-08-03",
@@ -1734,7 +1734,35 @@
       "provenanceByScope": {
         "listed": "TWSE 原始資料自行計算"
       },
-      "otcError": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=30)"
+      "otcError": "HTTPSConnectionPool(host='www.tpex.org.tw', port=443): Read timed out. (read timeout=30)",
+      "indexOpen": 37965.71,
+      "indexHigh": 38220.84,
+      "indexLow": 37208.29,
+      "indexOhlcClose": 37870.34
+    },
+    {
+      "date": "2026-12-29",
+      "listed": 152.54,
+      "otc": 156.88,
+      "overall": 153.58,
+      "indexClose": 38774.44,
+      "listedLoanTwd": 418522545000,
+      "listedCollateralTwd": 638430585910,
+      "listedCoverage": 0.991235,
+      "listedMatched": 1244,
+      "listedPositive": 1255,
+      "provenance": "TWSE 上市公開日資料自行計算",
+      "provenanceByScope": {
+        "listed": "TWSE 原始資料自行計算",
+        "otc": "TPEx 原始資料自行計算",
+        "overall": "TWSE + TPEx 融資金額加權計算"
+      },
+      "otcLoanTwd": 131426817000,
+      "otcCollateralTwd": 206184075690,
+      "otcCoverage": 0.984412,
+      "otcMatched": 821,
+      "otcPositive": 834,
+      "otcSource": "TPEx OpenAPI 上櫃融資＋收盤行情；TPEx 融資金額報表"
     }
   ]
 }
