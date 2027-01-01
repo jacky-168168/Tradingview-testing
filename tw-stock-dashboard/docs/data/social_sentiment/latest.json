@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generatedAt": "2027-01-01T15:03:07.123309Z",
+  "generatedAt": "2027-01-01T17:17:14.935146Z",
   "sources": {
     "PTT": {
       "status": "ok",
       "method": "官方 Atom",
       "url": "https://www.ptt.cc/atom/stock.xml",
-      "freshCount": 20,
+      "freshCount": 21,
       "timestampBasis": "Atom 發布時間",
-      "boardFreshCount": 12,
-      "pushLabelsFound": 14
+      "boardFreshCount": 15,
+      "pushLabelsFound": 17
     },
     "Bluesky": {
       "status": "ok",
-      "freshCount": 48,
+      "freshCount": 49,
       "queryHealth": {
         "queriesAttempted": 12,
         "queriesSucceeded": 12,
@@ -43,34 +43,34 @@
     },
     "新聞": {
       "status": "ok",
-      "freshCount": 69
+      "freshCount": 68
     }
   },
   "social": {
-    "sample": 20,
+    "sample": 21,
     "bull": 1,
     "bear": 0,
-    "neutral": 19,
+    "neutral": 20,
     "directional": 1,
     "status": "已有樣本｜偏多討論較多",
     "method": "僅將具投資語境的非轉載標題計入多空樣本；保留無關／轉載原文供核對。依保守文字規則判讀，不能代表市場共識，未經 LLM 語意分類。",
     "rawSample": 80,
-    "investmentDiscussion": 20,
-    "originalDiscussion": 20,
-    "repostedNews": 37,
-    "unrelated": 23,
+    "investmentDiscussion": 21,
+    "originalDiscussion": 21,
+    "repostedNews": 34,
+    "unrelated": 25,
     "platformCounts": {
-      "PTT": 7,
+      "PTT": 8,
       "Bluesky": 13,
       "Threads": 0,
       "Instagram": 0
     }
   },
   "news": {
-    "sample": 69,
+    "sample": 68,
     "bull": 1,
     "bear": 0,
-    "neutral": 68,
+    "neutral": 67,
     "directional": 1,
     "status": "已有樣本｜偏多討論較多",
     "method": "只要有一篇有效公開貼文就視為已有樣本；關鍵詞僅供觀察，篇數少不代表市場共識，也不是留言全文分析"
@@ -83,6 +83,68 @@
   "items": [
     {
       "platform": "PTT",
+      "title": "[心得] 2003~2026台股大盤報酬率",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798821554.A.FD8.html",
+      "publishedAt": "2027-01-01T16:39:14Z",
+      "stance": "中立／難判",
+      "contentType": "投資討論",
+      "investmentEligible": true,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 3,
+      "pushLabel": "3",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數",
+      "semantic": {
+        "model": "gemini-3.5-flash-lite",
+        "intent": "投資意見",
+        "stance": "中立／難判",
+        "emotion": "理性分析",
+        "confidence": "高",
+        "evidence": "[心得] 2003~2026台股大盤報酬率",
+        "method": "Google Gemini 對公開摘要的逐篇語意研判，非真實留言情緒或市場共識"
+      }
+    },
+    {
+      "platform": "PTT",
+      "title": "[心得] 2026 年報",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798821147.A.D17.html",
+      "publishedAt": "2027-01-01T16:32:27Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 3,
+      "pushLabel": "3",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "Bluesky",
+      "title": "工程師半夜修機台，太太轉身繼續睡！台積電近40年的工作文化，下一代還撐得住嗎？ www.bnext.com.tw/article/9371...",
+      "url": "https://bsky.app/profile/purebox.bsky.social/post/3n62meqt6es2t",
+      "publishedAt": "2027-01-01T16:25:09.832000Z",
+      "stance": "中立／難判",
+      "contentType": "非投資話題",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "Bluesky 官方公開搜尋 API（最多160字摘要；規則判讀全文，不含留言）"
+    },
+    {
+      "platform": "PTT",
+      "title": "[新聞] AI晶片大陸市占率華為只差輝達6個百分點",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798818271.A.295.html",
+      "publishedAt": "2027-01-01T15:44:31Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 5,
+      "pushLabel": "5",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
       "title": "[心得] 2026正五貪狗短線投機年報",
       "url": "https://www.ptt.cc/bbs/Stock/M.1798813707.A.638.html",
       "publishedAt": "2027-01-01T14:28:27Z",
@@ -91,8 +153,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 29,
-      "pushLabel": "29",
+      "pushScore": 95,
+      "pushLabel": "95",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -105,8 +167,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 20,
-      "pushLabel": "20",
+      "pushScore": 41,
+      "pushLabel": "41",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -119,8 +181,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 2,
-      "pushLabel": "2",
+      "pushScore": 3,
+      "pushLabel": "3",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -133,8 +195,8 @@
       "investmentEligible": true,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 19,
-      "pushLabel": "19",
+      "pushScore": 21,
+      "pushLabel": "21",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數",
       "semantic": {
         "model": "gemini-3.5-flash-lite",
@@ -156,8 +218,8 @@
       "investmentEligible": true,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 3,
-      "pushLabel": "3",
+      "pushScore": 2,
+      "pushLabel": "2",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數",
       "semantic": {
         "model": "gemini-3.5-flash-lite",
@@ -230,8 +292,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 37,
-      "pushLabel": "37",
+      "pushScore": 41,
+      "pushLabel": "41",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -244,8 +306,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 10,
-      "pushLabel": "10",
+      "pushScore": 12,
+      "pushLabel": "12",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -258,8 +320,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 24,
-      "pushLabel": "24",
+      "pushScore": 23,
+      "pushLabel": "23",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1129,59 +1191,15 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 2026 績效之王 前100名",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798714481.A.BD1.html",
-      "publishedAt": "2026-12-31T10:54:41Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 外資封關提款215億！買超5強全金融　狂掃",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798714090.A.97A.html",
-      "publishedAt": "2026-12-31T10:48:10Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 00900公告配息金額 0.142元",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798712481.A.F7E.html",
-      "publishedAt": "2026-12-31T10:21:21Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 00915、00918、00923成分股定期審核結果",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798712392.A.43D.html",
-      "publishedAt": "2026-12-31T10:19:52Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "creatorMedia": [
     {
       "platform": "YouTube",
-      "title": "台股從蠻牛轉\"慢牛\"? 台股2027該怎麼布局? 台股2027往哪走? 11大投顧預測高點一次看│20270101-1股海揚帆*陳斯寧 孫嘉明 黃紫東",
-      "url": "https://www.youtube.com/watch?v=iRV2e4CqeoQ",
-      "publishedAt": "2027-01-01T14:04:04Z",
-      "sourceName": "非凡商業台",
+      "title": "#台股 #股票  #股市",
+      "url": "https://www.youtube.com/watch?v=njrfLCrQNtc",
+      "publishedAt": "2027-01-01T16:42:57Z",
+      "sourceName": "沈佳明",
       "contentType": "創作者影片標題",
       "method": "YouTube Data API search.list（僅標題、發布時間與頻道名稱；非觀眾或散戶情緒）"
     }
@@ -1521,6 +1539,20 @@
   "pttNewsItems": [
     {
       "platform": "PTT",
+      "title": "[新聞] 才宣布漲價！路易莎最新AI餐點照遭轟「",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798810955.A.A42.html",
+      "publishedAt": "2027-01-01T13:42:35Z",
+      "stance": "中立／難判",
+      "contentType": "新聞轉載",
+      "investmentEligible": false,
+      "tone": "未驗證",
+      "method": "標題規則（非留言全文）",
+      "pushScore": 41,
+      "pushLabel": "41",
+      "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
+    },
+    {
+      "platform": "PTT",
       "title": "[新聞] 新一屆國會1/3開議　民主黨「100小時議程",
       "url": "https://www.ptt.cc/bbs/Stock/M.1798798840.A.027.html",
       "publishedAt": "2027-01-01T10:20:40Z",
@@ -1529,8 +1561,8 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 37,
-      "pushLabel": "37",
+      "pushScore": 41,
+      "pushLabel": "41",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1543,22 +1575,22 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 24,
-      "pushLabel": "24",
+      "pushScore": 23,
+      "pushLabel": "23",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
       "platform": "PTT",
-      "title": "[新聞] 才宣布漲價！路易莎最新AI餐點照遭轟「",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798810955.A.A42.html",
-      "publishedAt": "2027-01-01T13:42:35Z",
+      "title": "[新聞] AI晶片大陸市占率華為只差輝達6個百分點",
+      "url": "https://www.ptt.cc/bbs/Stock/M.1798818271.A.295.html",
+      "publishedAt": "2027-01-01T15:44:31Z",
       "stance": "中立／難判",
       "contentType": "新聞轉載",
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）",
-      "pushScore": 20,
-      "pushLabel": "20",
+      "pushScore": 5,
+      "pushLabel": "5",
       "pushBasis": "PTT 公開看板顯示；僅為頁面快照，不是留言全文或實際觀看數"
     },
     {
@@ -1805,50 +1837,6 @@
       "investmentEligible": false,
       "tone": "未驗證",
       "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 2026 績效之王 前100名",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798714481.A.BD1.html",
-      "publishedAt": "2026-12-31T10:54:41Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[新聞] 外資封關提款215億！買超5強全金融　狂掃",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798714090.A.97A.html",
-      "publishedAt": "2026-12-31T10:48:10Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 00900公告配息金額 0.142元",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798712481.A.F7E.html",
-      "publishedAt": "2026-12-31T10:21:21Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
-    },
-    {
-      "platform": "PTT",
-      "title": "[情報] 00915、00918、00923成分股定期審核結果",
-      "url": "https://www.ptt.cc/bbs/Stock/M.1798712392.A.43D.html",
-      "publishedAt": "2026-12-31T10:19:52Z",
-      "stance": "中立／難判",
-      "contentType": "新聞轉載",
-      "investmentEligible": false,
-      "tone": "未驗證",
-      "method": "標題規則（非留言全文）"
     }
   ],
   "notes": [
@@ -1864,19 +1852,19 @@
     "status": "verified",
     "model": "gemini-3.5-flash-lite",
     "inferenceCalls": 1,
-    "cachedClassifications": 17,
-    "newlyClassified": 3,
+    "cachedClassifications": 20,
+    "newlyClassified": 1,
     "unclassified": 0,
-    "updatedAt": "2027-01-01T15:03:15.681Z",
+    "updatedAt": "2027-01-01T17:17:22.574Z",
     "error": null,
     "method": "真實 Gemini 模型判讀另行統計；未覆蓋規則式偏多偏空及 TITAN 風控",
-    "candidateCount": 20,
-    "classifiedCount": 20,
-    "investmentCount": 4,
+    "candidateCount": 21,
+    "classifiedCount": 21,
+    "investmentCount": 5,
     "bullish": 1,
     "bearish": 0,
-    "neutral": 3,
-    "originalRuleCount": 20,
+    "neutral": 4,
+    "originalRuleCount": 21,
     "noTrade": true
   }
 }
